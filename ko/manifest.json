@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "0.2.25",
-  "built": "2026-11-28T17:31:08+09:00",
-  "release": "ko-0.2.25",
+  "version": "0.2.27",
+  "built": "2026-12-18T03:38:44+09:00",
+  "release": "ko-0.2.27",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "51eedadf659a9599935776bcb8b2013cd3a988a642519766b92a46362e23bc42",
-      "size": 115140126,
+      "patchedSha256": "c4388a7cea529ec55e9c9593f08165f7dab217e008473bdb3235c6481fa707a6",
+      "size": 115139785,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "939af8f628c8adefafe67a6165125cf2fbe4335b205979c430a94e09e4176199",
-      "release": "ko-0.2.25",
+      "release": "ko-0.2.27",
       "enc": {
         "keyId": 1,
-        "sha256": "c51dfadabbc98f7ce02390eee7dd94676612fc22e05f6bab63b5bd5208b3da7a",
-        "size": 115141904
+        "sha256": "506f46f60c68b2e0e501622889f5ecf94bc95a7d68d6d51fa383ea9b6e6730fc",
+        "size": 115141563
       },
       "packs": [
         {
@@ -35,12 +35,25 @@
           "base": "939af8f628c8adefafe67a6165125cf2fbe4335b205979c430a94e09e4176199",
           "entries": 163,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "ko-0.2.25",
-          "size": 8984229,
+          "release": "ko-0.2.27",
+          "size": 8984380,
           "enc": {
             "keyId": 1,
-            "sha256": "e93e1b04ef7c8a9cd3984ac37e5c89c3667d8c891e8aa5d8f08317a45bfe655b",
-            "size": 8984391
+            "sha256": "1ed04d1a8cfc3733b8683780484437dd66fd921c5591201faaede69da53cd142",
+            "size": 8984542
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "51eedadf659a9599935776bcb8b2013cd3a988a642519766b92a46362e23bc42",
+          "entries": 3,
+          "asset": "config.conf.from-0.2.25.pack.zip.wsre",
+          "release": "ko-0.2.27",
+          "size": 4240337,
+          "enc": {
+            "keyId": 1,
+            "sha256": "d29c70f23bf41c8b2f141735314f56d82ea4bfdf7e0f573fd878cfa9ffc05542",
+            "size": 4240435
           }
         }
       ]
@@ -1924,9 +1937,24 @@
       "sha256": "74d4cda276152cdcb55a620f2e5ffc13850b529f29e945215c43f74de20bfc12",
       "size": 16127812,
       "path": "script.script"
+    },
+    {
+      "sha256": "51eedadf659a9599935776bcb8b2013cd3a988a642519766b92a46362e23bc42",
+      "size": 115140126,
+      "path": "config.conf"
     }
   ],
   "changes": [
+    {
+      "version": "0.2.27",
+      "date": "2026-12-18",
+      "items": [
+        {
+          "src": "t",
+          "text": "함선 도감 표기 수정"
+        }
+      ]
+    },
     {
       "version": "0.2.25",
       "date": "2026-11-28",
@@ -2074,16 +2102,6 @@
         {
           "src": "t",
           "text": "0.0.631.2 신규·변경 문장 번역 추가 (147곳: 스킨 대사, 이벤트 공지, 신규 장비 등)"
-        }
-      ]
-    },
-    {
-      "version": "0.2.5",
-      "date": "2026-10-23",
-      "items": [
-        {
-          "src": "t",
-          "text": "게임 데이터 0.0.631.2에 맞춰 다시 만듦 (번역 변경 없음)"
         }
       ]
     }
