@@ -1,4 +1,4 @@
-# wsgr-GlobalR-patch
+# WSGirlobalR
 
 전함소녀 R(중국 본토판) 비공식 한국어 패치 배포 저장소입니다.
 
