@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "0.2.28.test",
-  "built": "2026-12-20T00:26:00+09:00",
-  "release": "ko-0.2.28.test",
+  "version": "0.2.29.test",
+  "built": "2026-12-20T01:35:36+09:00",
+  "release": "ko-0.2.29.test",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "f5aea6a1b69370744073b8e5a1023d6187a7962924724d0d59aca9cc293e5286",
-      "size": 115140067,
+      "patchedSha256": "6df337d474771c3d4ddb169ba3d2e2804692a345c41dc4ea1d529beccd3fab90",
+      "size": 115140674,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "939af8f628c8adefafe67a6165125cf2fbe4335b205979c430a94e09e4176199",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.29.test",
       "enc": {
         "keyId": 1,
-        "sha256": "c891207873f6f1ffbb6060983b9e74ad87729c81c0f72f84e3ecc967ddf761c0",
-        "size": 115141845
+        "sha256": "c01cb3ca979d0698e09b411411ee0969e14ccb383c689db8dc6f2509823e06af",
+        "size": 115142452
       },
       "packs": [
         {
@@ -35,25 +35,25 @@
           "base": "939af8f628c8adefafe67a6165125cf2fbe4335b205979c430a94e09e4176199",
           "entries": 163,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "ko-0.2.28.test",
-          "size": 8984399,
+          "release": "ko-0.2.29.test",
+          "size": 8983803,
           "enc": {
             "keyId": 1,
-            "sha256": "089975dd0c6118d4c902b0da43a3c5f0dc432d8de38bc79980bfa86c2166c886",
-            "size": 8984561
+            "sha256": "4d1b6172352cbbf3bc39b5dd6ef3645fb695189c5425910595664f955f2ac52b",
+            "size": 8983965
           }
         },
         {
           "kind": "hotfix",
-          "base": "c4388a7cea529ec55e9c9593f08165f7dab217e008473bdb3235c6481fa707a6",
-          "entries": 5,
-          "asset": "config.conf.from-0.2.27.pack.zip.wsre",
-          "release": "ko-0.2.28.test",
-          "size": 4344974,
+          "base": "f5aea6a1b69370744073b8e5a1023d6187a7962924724d0d59aca9cc293e5286",
+          "entries": 6,
+          "asset": "config.conf.from-0.2.28.test.pack.zip.wsre",
+          "release": "ko-0.2.29.test",
+          "size": 4684825,
           "enc": {
             "keyId": 1,
-            "sha256": "114cf5ca024c68aabff1e1fe4a7e027f7c32b13c379b227d7e23f012df5fd426",
-            "size": 4345072
+            "sha256": "a4a3a4b97f202b32ae45a2057ea251b0b94b6ec055e2a75a097488ea7189c7fb",
+            "size": 4684923
           }
         }
       ]
@@ -2060,9 +2060,24 @@
       "sha256": "0a93888005b20bdc5829d9ca7b17741f12f9a1653420bb23d82adbf3c473b028",
       "size": 25394,
       "path": "data_cn/ui_cn/remake.unity3d"
+    },
+    {
+      "sha256": "f5aea6a1b69370744073b8e5a1023d6187a7962924724d0d59aca9cc293e5286",
+      "size": 115140067,
+      "path": "config.conf"
     }
   ],
   "changes": [
+    {
+      "version": "0.2.29.test",
+      "date": "2026-12-20",
+      "items": [
+        {
+          "src": "t",
+          "text": "시험판(검수 전): 맞춤법·함급 표기 정리"
+        }
+      ]
+    },
     {
       "version": "0.2.28.test",
       "date": "2026-12-20",
@@ -2198,28 +2213,6 @@
         {
           "src": "g",
           "text": "건조 육성 이벤트 배너를 새 그림으로 바꾸고 글자 오타(건초 → 건조)를 고침"
-        }
-      ]
-    },
-    {
-      "version": "0.2.10",
-      "date": "2026-11-05",
-      "items": [
-        {
-          "src": "t",
-          "text": "게임 0.0.638.2 대응: 핼러윈 이벤트 공지, 신규 스킨 4종 이름·대사, 한정 임무·패키지 번역 추가"
-        },
-        {
-          "src": "t",
-          "text": "업데이트로 원문이 다듬어진 함선 대사·도감 설명·스킬 설명(수치 변경 포함) 번역 갱신"
-        },
-        {
-          "src": "t",
-          "text": "전리품 이벤트 공지 제목과 전리품 상점 신규 품목 이름 번역 추가"
-        },
-        {
-          "src": "t",
-          "text": "충전 일시 중단 안내 번역 추가 (2곳)"
         }
       ]
     }
