@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minAppVersion": 18,
+  "minAppVersion": 50,
   "notice": "",
   "languages": [
     {
@@ -15,5 +15,6 @@
       "manifest": "ko/manifest.json",
       "version": "0.2.27"
     }
-  ]
+  ],
+  "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.17"
 }
