@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "0.2.29.test",
-  "built": "2026-12-20T01:35:36+09:00",
-  "release": "ko-0.2.29.test",
+  "version": "0.2.30",
+  "built": "2026-12-24T20:23:30+09:00",
+  "release": "ko-0.2.30",
   "target": {
     "versions": [
       {
-        "check": "0.0.650.2",
+        "check": "0.0.652.1",
         "apk": "5.6.1"
       }
     ]
@@ -16,44 +16,31 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "6df337d474771c3d4ddb169ba3d2e2804692a345c41dc4ea1d529beccd3fab90",
-      "size": 115140674,
+      "patchedSha256": "0e7a3b75eb82e6df85a622e14d5395a6709e1805a7272f890ec591c646a2c10e",
+      "size": 130903572,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
-      "baseSha256": "939af8f628c8adefafe67a6165125cf2fbe4335b205979c430a94e09e4176199",
-      "release": "ko-0.2.29.test",
+      "baseSha256": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
+      "release": "ko-0.2.30",
       "enc": {
         "keyId": 1,
-        "sha256": "c01cb3ca979d0698e09b411411ee0969e14ccb383c689db8dc6f2509823e06af",
-        "size": 115142452
+        "sha256": "7c5aea50160841431cc5f4a38d315cb85ff5166c7eac90cdd0c5878793f204e4",
+        "size": 130905590
       },
       "packs": [
         {
           "kind": "full",
-          "base": "939af8f628c8adefafe67a6165125cf2fbe4335b205979c430a94e09e4176199",
-          "entries": 163,
+          "base": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
+          "entries": 129,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "ko-0.2.29.test",
-          "size": 8983803,
+          "release": "ko-0.2.30",
+          "size": 8016723,
           "enc": {
             "keyId": 1,
-            "sha256": "4d1b6172352cbbf3bc39b5dd6ef3645fb695189c5425910595664f955f2ac52b",
-            "size": 8983965
-          }
-        },
-        {
-          "kind": "hotfix",
-          "base": "f5aea6a1b69370744073b8e5a1023d6187a7962924724d0d59aca9cc293e5286",
-          "entries": 6,
-          "asset": "config.conf.from-0.2.28.test.pack.zip.wsre",
-          "release": "ko-0.2.29.test",
-          "size": 4684825,
-          "enc": {
-            "keyId": 1,
-            "sha256": "a4a3a4b97f202b32ae45a2057ea251b0b94b6ec055e2a75a097488ea7189c7fb",
-            "size": 4684923
+            "sha256": "4dba107db2e60a56fc184b8aedf3ccc786dfd70493aa0e8509b3ee3af17edaa9",
+            "size": 8016869
           }
         }
       ]
@@ -350,18 +337,18 @@
     {
       "path": "data/prefab/game/score_cia.unity3d",
       "type": "bundle",
-      "patchedSha256": "98f98a1fe6824ef9de63bf2e95a73f4a36a212de2c4d74bbbf0def812d321532",
-      "size": 72041,
+      "patchedSha256": "5da56d8debf34ca23464c79a101ddc5b30daa39582db485edf2cb06b1613b597",
+      "size": 81809,
       "asset": "data__prefab__game__score_cia.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "files",
-      "baseSha256": "ac840774fdc2deacf96a65def0e66456c6cd542ef5021585b6c10a4db3bad36b",
-      "release": "ko-0.2.24",
+      "baseSha256": "256449005a483619e3fef61b64d6fc2d2b927b06a83634e09cb6017cc7bfe788",
+      "release": "ko-0.2.30",
       "enc": {
         "keyId": 1,
-        "sha256": "f8990d6a93bae250da336d52ab8cb1e1119f0c0e17d1690b149d6454a2553942",
-        "size": 72075
+        "sha256": "48e5fef7b09dae0fa37911835e6cf712b05d777260f876ca90730b08601a4069",
+        "size": 81843
       }
     },
     {
@@ -809,18 +796,18 @@
     {
       "path": "data/ui/restaurant.unity3d",
       "type": "bundle",
-      "patchedSha256": "9a39a97a828226af3d4075c3d9b673171bc8015565734fef07c147b89a350d64",
-      "size": 4005639,
+      "patchedSha256": "7ccdceb76b7195c3ce41b25dc6cf739f47a05ed5836a7b24f54a95ba2f02f8f1",
+      "size": 3974039,
       "asset": "data__ui__restaurant.unity3d.wsre",
       "required": false,
       "group": "menu",
-      "baseSource": "apk",
-      "baseSha256": "148c9838dc388489b3a1e38e28514d2607d6f3ec70e136bfc52c3dc182741d52",
-      "release": "ko-0.1.3",
+      "baseSource": "files",
+      "baseSha256": "10c40cb9dd60bd08c824834e98c9adfb9806d7ac749de26eae1cbbeb99f665a1",
+      "release": "ko-0.2.30",
       "enc": {
         "keyId": 1,
-        "sha256": "ca4b1ce706b4933f33151dcc7d4c184c268b882b1728da76fce8b7b2cfe7f76a",
-        "size": 4005721
+        "sha256": "192f1d7df75f2cb6618a83d0f006a0261e5550d4bafa5cf26cef3fbfe649bd19",
+        "size": 3974121
       }
     },
     {
@@ -1132,18 +1119,18 @@
     {
       "path": "data_cn/prefab_cn/game/ship_detail.unity3d",
       "type": "bundle",
-      "patchedSha256": "c8cb7e291cd0d851b408cd98f19cfef0614a842d88f1c8f95f985f7f534522a3",
-      "size": 134631,
+      "patchedSha256": "a164537c7ae8360280533f835eff442a1f186f239a64ac7f0b3d31949c0130e9",
+      "size": 135122,
       "asset": "data_cn__prefab_cn__game__ship_detail.unity3d.wsre",
       "required": false,
       "group": "menu",
-      "baseSource": "apk",
-      "baseSha256": "0ea2da77c4a0957339c0739448bfd60b2459b716ba9a8ea1e9d75ab283af4340",
-      "release": "ko-0.2.24",
+      "baseSource": "files",
+      "baseSha256": "ffdece15a9b0c13878e20366d45232ee7bcdbecaa1747c69419c6f6e8d1d713e",
+      "release": "ko-0.2.30",
       "enc": {
         "keyId": 1,
-        "sha256": "0cc6336e10d57a4d218a728e5dfbe164d2a53db6c3a9f3983318df84fdfa87fd",
-        "size": 134665
+        "sha256": "6906e7a50fe2fa581d4c28bc6da78b3433bbb43ae7ecaa4e2354907317cc0c6a",
+        "size": 135156
       }
     },
     {
@@ -1625,31 +1612,31 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "7f400f3f0649ceb448bd4a5255a6a54eabcaa92a686b1d2382e4e47bf16823c8",
-      "size": 16133220,
+      "patchedSha256": "918b72ec1437ef7e2e29cb1260154706a942d0bdf58074d6fd94dca649f585b4",
+      "size": 15909138,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
-      "baseSha256": "3905b90d19f424749181ec93bbf0e60ceb33b9efc15d04e5b6802024c7f6b685",
-      "release": "ko-0.2.25",
+      "baseSha256": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
+      "release": "ko-0.2.30",
       "enc": {
         "keyId": 1,
-        "sha256": "521e0871a08133df3fdc838b2c76d5b6f750c30fbc0a194442b305837f79ff9e",
-        "size": 16133494
+        "sha256": "d7f3f83c615530fe5f4c3c77c4a3096b334e158512d6b7c285c9c344d20609c4",
+        "size": 15909412
       },
       "packs": [
         {
           "kind": "full",
-          "base": "3905b90d19f424749181ec93bbf0e60ceb33b9efc15d04e5b6802024c7f6b685",
-          "entries": 48,
+          "base": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
+          "entries": 45,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "ko-0.2.25",
-          "size": 884445,
+          "release": "ko-0.2.30",
+          "size": 785201,
           "enc": {
             "keyId": 1,
-            "sha256": "b6f1eb3745ac78e2707926a371937db90efda5270423d9dc4145a7ccbe4fe37e",
-            "size": 884479
+            "sha256": "8df76a117b250858692a72e91de9d549f338c35463b6bb3b9287f9b40c7d5595",
+            "size": 785235
           }
         }
       ]
@@ -1805,6 +1792,11 @@
       "sha256": "064a87d9bee16f6c318b22f4da71c9efe69e917f0be78bc33d43039e8755202a",
       "size": 1279454,
       "path": "data/ui/pve.unity3d"
+    },
+    {
+      "sha256": "9a39a97a828226af3d4075c3d9b673171bc8015565734fef07c147b89a350d64",
+      "size": 4005639,
+      "path": "data/ui/restaurant.unity3d"
     },
     {
       "sha256": "905f5a7f74f60c7c4232aad92e5e2ec56f8480c6e344d918608f0db865bca44f",
@@ -2065,9 +2057,39 @@
       "sha256": "f5aea6a1b69370744073b8e5a1023d6187a7962924724d0d59aca9cc293e5286",
       "size": 115140067,
       "path": "config.conf"
+    },
+    {
+      "sha256": "6df337d474771c3d4ddb169ba3d2e2804692a345c41dc4ea1d529beccd3fab90",
+      "size": 115140674,
+      "path": "config.conf"
+    },
+    {
+      "sha256": "98f98a1fe6824ef9de63bf2e95a73f4a36a212de2c4d74bbbf0def812d321532",
+      "size": 72041,
+      "path": "data/prefab/game/score_cia.unity3d"
+    },
+    {
+      "sha256": "c8cb7e291cd0d851b408cd98f19cfef0614a842d88f1c8f95f985f7f534522a3",
+      "size": 134631,
+      "path": "data_cn/prefab_cn/game/ship_detail.unity3d"
+    },
+    {
+      "sha256": "7f400f3f0649ceb448bd4a5255a6a54eabcaa92a686b1d2382e4e47bf16823c8",
+      "size": 16133220,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "0.2.30",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "src": "t",
+          "text": "게임 0.0.652.1 대응, 성탄절 새 글 번역"
+        }
+      ]
+    },
     {
       "version": "0.2.29.test",
       "date": "2026-12-20",
@@ -2187,32 +2209,6 @@
         {
           "src": "t",
           "text": "이201(伊-201) 검열판 이름이 한자로 나오던 문제를 고침"
-        }
-      ]
-    },
-    {
-      "version": "0.2.14",
-      "date": "2026-11-17",
-      "items": [
-        {
-          "src": "t",
-          "text": "게임 0.0.642.1 대응: 건조 육성 이벤트 공지, 신규 함선 4척(인컴퍼러블(디젤 엔진안)·카럴 도르만·로어노크·U-1308) 이름·대사·도감 번역 추가"
-        },
-        {
-          "src": "t",
-          "text": "업데이트로 원문이 바뀐 함선 도감 설명(함선 번호 추가 등)·스킬 설명 번역 갱신"
-        },
-        {
-          "src": "t",
-          "text": "함선 도감 설명 맨 앞의 원어 함선 이름 표기를 바로잡고, 도감·공지 속 함선 이름을 기존 표기에 맞춤"
-        },
-        {
-          "src": "g",
-          "text": "메인 화면 이벤트 배너 묶음을 새 판 기준으로 다시 만듦(배너 50장 한글 유지)"
-        },
-        {
-          "src": "g",
-          "text": "건조 육성 이벤트 배너를 새 그림으로 바꾸고 글자 오타(건초 → 건조)를 고침"
         }
       ]
     }
