@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "0.2.30",
-  "built": "2026-12-24T20:23:30+09:00",
-  "release": "ko-0.2.30",
+  "version": "0.2.31",
+  "built": "2026-12-24T22:33:07+09:00",
+  "release": "ko-0.2.31",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "0e7a3b75eb82e6df85a622e14d5395a6709e1805a7272f890ec591c646a2c10e",
-      "size": 130903572,
+      "patchedSha256": "1710f7f8755f073fbe6475932ec2133df01f2bc9cab7b7c09b9ce2c892e149fb",
+      "size": 130904642,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
-      "release": "ko-0.2.30",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "7c5aea50160841431cc5f4a38d315cb85ff5166c7eac90cdd0c5878793f204e4",
-        "size": 130905590
+        "sha256": "2a978ff85723b21194809ad845de6454c2d037c3dc558215e5e839659a3404b3",
+        "size": 130906660
       },
       "packs": [
         {
@@ -35,12 +35,25 @@
           "base": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
           "entries": 129,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "ko-0.2.30",
-          "size": 8016723,
+          "release": "ko-0.2.31",
+          "size": 8025253,
           "enc": {
             "keyId": 1,
-            "sha256": "4dba107db2e60a56fc184b8aedf3ccc786dfd70493aa0e8509b3ee3af17edaa9",
-            "size": 8016869
+            "sha256": "78d5cfd23a2e3dad165e4b2480258c73942f398e78354b5a2d3c5b0a24cb634c",
+            "size": 8025399
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "0e7a3b75eb82e6df85a622e14d5395a6709e1805a7272f890ec591c646a2c10e",
+          "entries": 4,
+          "asset": "config.conf.from-0.2.30.pack.zip.wsre",
+          "release": "ko-0.2.31",
+          "size": 3496681,
+          "enc": {
+            "keyId": 1,
+            "sha256": "9823113cd2f45f36c3519dc686c28b3a7298881c76f358c7dc9b7ce2943d14e6",
+            "size": 3496763
           }
         }
       ]
@@ -48,35 +61,35 @@
     {
       "path": "data/effect/spine/warning_down_effect.unity3d",
       "type": "bundle",
-      "patchedSha256": "2feaf52fe2a1c16fb8d318c7ce97e69f5c4c873b21ac8c94b35e265154311bd5",
-      "size": 26327,
+      "patchedSha256": "c9fb5445d504d08a094e98e163aa8b05ba1e9adcca713aefe1d419f1eca31397",
+      "size": 27726,
       "asset": "data__effect__spine__warning_down_effect.unity3d.wsre",
       "required": false,
       "group": "common",
       "baseSource": "apk",
       "baseSha256": "ef2bf689ccc183344317c6df3a21be849d3975890d239205b866649422687f35",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "d9252a9b2f2d2fa760cb579317ab995422f03a607ed07d6a8b52282248f8aafd",
-        "size": 26361
+        "sha256": "09e44e7bf32cf930c455cacf8c9619e6f65d79b30f3535c2993e257143d5e471",
+        "size": 27760
       }
     },
     {
       "path": "data/effect/spine/warning_up_effect.unity3d",
       "type": "bundle",
-      "patchedSha256": "3490be770b19f4c1800273791d814794e9676a9266c2fef228e28785a87e7e6c",
-      "size": 26841,
+      "patchedSha256": "f5c6e23d1dc6e11306b6578dc3f8f5db602207e720c4f55658696ec46755424b",
+      "size": 28472,
       "asset": "data__effect__spine__warning_up_effect.unity3d.wsre",
       "required": false,
       "group": "common",
       "baseSource": "apk",
       "baseSha256": "28f54aacbabbae877dc6994225e297cf35f22c364d4e61c1c562aa47dc9da4ff",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "299c29a03d2726fcd99816ce2eed015f025aed59d2ba259d25279a2a17956a6d",
-        "size": 26875
+        "sha256": "e01b373be389cdbdab07f762109da0c0da87a94add1947468f82112b10ea6ed9",
+        "size": 28506
       }
     },
     {
@@ -575,18 +588,18 @@
     {
       "path": "data/ui/activity/main.unity3d",
       "type": "bundle",
-      "patchedSha256": "92ba7d9719ba0423fb39adad26e28bda96ef563e984a47288402b0eb259609fa",
-      "size": 578211,
+      "patchedSha256": "83b9bd6fe6c90d460552226b8cef870ed140e74ed8333ee29648d2265a21ee29",
+      "size": 577683,
       "asset": "data__ui__activity__main.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "48d78a5f324e991ff4a729d792cd0a425ec9f9629cd295a41e2d734634597a86",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "551fd0635f2fd29f3190a2424f1b6d43fcd763f7999dbd2f43de1b4cebaef6fc",
-        "size": 578245
+        "sha256": "126a008f410bc00af3f1e14b90ebf00ae6bbd255c8239f7a5167ee354901b48d",
+        "size": 577717
       }
     },
     {
@@ -609,18 +622,18 @@
     {
       "path": "data/ui/common.unity3d",
       "type": "bundle",
-      "patchedSha256": "41f79502a137c44ea080c164c038696ca8721ca94f183e882a9ba6b19523e856",
-      "size": 999823,
+      "patchedSha256": "d82ffe32d3ca8e4b378115e4a59e309b7d4dc03080ff64764f0953337241674e",
+      "size": 1045888,
       "asset": "data__ui__common.unity3d.wsre",
       "required": false,
       "group": "common",
       "baseSource": "apk",
       "baseSha256": "a54e396b9f6676e7548c8a6a7d63107b1a308e7a8ac607ac59910e0f46eeeb76",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "f86702f1e5f18c97c59fe573e0b1c3f1e9c7afbc29ec4de491a0f80029fc0413",
-        "size": 999857
+        "sha256": "343d015878f3883af84cb1ad61dda34a5141a2b170c05e0b8c92c21408d3c392",
+        "size": 1045922
       }
     },
     {
@@ -677,52 +690,52 @@
     {
       "path": "data/ui/furniturecase.unity3d",
       "type": "bundle",
-      "patchedSha256": "59e30e779fb3826dcd62275350ba0128b31b5bb1bd878194ff688abe65bcda79",
-      "size": 1363561,
+      "patchedSha256": "056eff0be6adb5893d0abec514f671176ea4f9c40f2dd6772e2fa3e1b1b535dc",
+      "size": 2482872,
       "asset": "data__ui__furniturecase.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "5a9cdfc6937afc5d90d966f3a93d37f0ce57fb21a56f39ca1fd19726fd596834",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "e29ccfb66c6cbc95adad834675acc5f6e351973162824977e9f1cf890c30f02e",
-        "size": 1363611
+        "sha256": "94cc36c02c145365edca607351879d080906ef50cc21adda97f4eb69a13412b6",
+        "size": 2482938
       }
     },
     {
       "path": "data/ui/guide_pic.unity3d",
       "type": "bundle",
-      "patchedSha256": "6cb8e0ae7a17e61bcfca3e203ed4cec89dd0e460730745d3b0491dee0ac4fa8c",
-      "size": 2278673,
+      "patchedSha256": "62ff14d4144fe284eed4dcdcccf0db7c153ac392302459ffa9efb3f9780c0087",
+      "size": 2789712,
       "asset": "data__ui__guide_pic.unity3d.wsre",
       "required": false,
       "group": "common",
       "baseSource": "apk",
       "baseSha256": "a28f68b8be239d072c653a1f0fdee61398aab9bc37069f6ad88ef7074e4eae54",
-      "release": "ko-0.1.8",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "cf9884ac60e534a732442c1c1de50152a9136678bb0d8f172e9a9763b111bc84",
-        "size": 2278739
+        "sha256": "869131de61c4b625771559ddea307d3ceee0e40ec83f31bf3c36043de46899a1",
+        "size": 2789778
       }
     },
     {
       "path": "data/ui/living_areas.unity3d",
       "type": "bundle",
-      "patchedSha256": "1573288f908ab3e13593d71b87d13ab90e2f5d00ae5669ac312a1e18a32d3dfc",
-      "size": 1283529,
+      "patchedSha256": "0137e3275a8a9fc93e250324c56a4dcf8d9960d96ae339cfb31f5424617f7518",
+      "size": 1266680,
       "asset": "data__ui__living_areas.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "316e1a1fcb6ffc6c80626a865e617d19f195f3d66bef209b15208b03f48417f5",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "11f504ef4cb3e3a0645dae14d05bce73989d7a10d08ca6af84d39132742fee8c",
-        "size": 1283579
+        "sha256": "f6648bb1e5099337b113b2d01a136e1c827408796b2680be00261c56ba96d4a7",
+        "size": 1266730
       }
     },
     {
@@ -745,18 +758,18 @@
     {
       "path": "data/ui/normal_war_event/buff_store.unity3d",
       "type": "bundle",
-      "patchedSha256": "86bc771a4ec165e95d5bfd776add0b1e5eb3828ab8dc2d9e54b4f14ba89109b3",
-      "size": 96172,
+      "patchedSha256": "3523e84e19bed07f2645a475e69323e7e07c1b9c6a7763e2d4061ab70d54fc2d",
+      "size": 110411,
       "asset": "data__ui__normal_war_event__buff_store.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "62a3294b1c595172a0cc899694ae26adeff444320455d6bbad63dd77b182c18e",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "56cd357334e2b535f7ff01a132d4aa7a3c191d8732d1d24b8b5ace3e997187d1",
-        "size": 96206
+        "sha256": "d99bd18635df417b9549ff393a213d301e732c59d8809f2bfa8086c9da6b43eb",
+        "size": 110445
       }
     },
     {
@@ -779,154 +792,154 @@
     {
       "path": "data/ui/pve.unity3d",
       "type": "bundle",
-      "patchedSha256": "5bde109523d5b04937ff9a7d1cd72f150ba91ad577da6c15defe9d9a91b3184f",
-      "size": 1212074,
+      "patchedSha256": "e8ce422bd017e934943fe27f17bc1a2c7c622303db26404b280b411e35ebf957",
+      "size": 1230466,
       "asset": "data__ui__pve.unity3d.wsre",
       "required": false,
       "group": "battle",
       "baseSource": "apk",
       "baseSha256": "3e05409c43c45ac58953e72f626e8deb9f3676d826995becf549690639944aaa",
-      "release": "ko-0.2.24",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "7a83349490a43c66b02fbddb8cf3789e6b4d79585cd04432e4f8b80693d8347e",
-        "size": 1212124
+        "sha256": "72b19cc5d21dec1c8b4b2d6b0cf155406160080f463e5dfd1cb5082819c07200",
+        "size": 1230516
       }
     },
     {
       "path": "data/ui/restaurant.unity3d",
       "type": "bundle",
-      "patchedSha256": "7ccdceb76b7195c3ce41b25dc6cf739f47a05ed5836a7b24f54a95ba2f02f8f1",
-      "size": 3974039,
+      "patchedSha256": "c126c6f5dc6c8eea2f934f5d8f2fb26628cb2da128cb090c18b43cae9a81dc42",
+      "size": 3975378,
       "asset": "data__ui__restaurant.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "files",
       "baseSha256": "10c40cb9dd60bd08c824834e98c9adfb9806d7ac749de26eae1cbbeb99f665a1",
-      "release": "ko-0.2.30",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "192f1d7df75f2cb6618a83d0f006a0261e5550d4bafa5cf26cef3fbfe649bd19",
-        "size": 3974121
+        "sha256": "a627b51686ab8f1781f21c9c966ad5bbcb064bf3ccc0f5e0d92405ab2a636333",
+        "size": 3975460
       }
     },
     {
       "path": "data/ui/ribbon.unity3d",
       "type": "bundle",
-      "patchedSha256": "f61eb06a3275cdc1f7ef3d6df03c50b35260425e0a88d216ae906420a6928d76",
-      "size": 1562101,
+      "patchedSha256": "9aed94915355c54cc66091b02af25e53550e42832b510b626775542c8bd63836",
+      "size": 1575396,
       "asset": "data__ui__ribbon.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "115bf0698f30ba9cf5d74877b2280545ab1f4aa732cc60cf386b8aa288f07d02",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "640841b50c6f5bab1d5d2b72aa1fffc73d48f28b4d609c4ccb21a6a5b46c5d4f",
-        "size": 1562151
+        "sha256": "c68ea8021726df1a77a667f414aff5f1bdeb679b7ee3201ca4abf39fd45d364e",
+        "size": 1575446
       }
     },
     {
       "path": "data/ui/score_event/main.unity3d",
       "type": "bundle",
-      "patchedSha256": "82db7ecd70f4f77c4a7967a9c92f391ba4c40c4cc10df351afde1469fd093344",
-      "size": 1002981,
+      "patchedSha256": "649fd957369a8f8d5f1e5374a1897d1e994e9d31fe85c7633abbfd25a2cc3a14",
+      "size": 1016990,
       "asset": "data__ui__score_event__main.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "1682c2ad726b9a186a744a259a545d2880a945fd779a3300a982b3cb2bab80c4",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "86689a85b12309e73ae3b4fdf062f089bc00bb7e4e0ce5305156d0be4762e0a5",
-        "size": 1003015
+        "sha256": "59fd57b1e92a1c643778fd268448f54b4532cf5165600d56cf31ce7a48399569",
+        "size": 1017024
       }
     },
     {
       "path": "data/ui/secretary.unity3d",
       "type": "bundle",
-      "patchedSha256": "c90013ed5b9e232b15dabb05e132fd15b0fdfeecf4143dbc1d8d6cbe1a106a88",
-      "size": 97823,
+      "patchedSha256": "d901ea98a9e97ba79b9fb9b75adbadf565d71b5bcc0c993a4300b9d00e63b005",
+      "size": 107166,
       "asset": "data__ui__secretary.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "67e98673116b855eea5805c7c088a426a01653dd424a3934efe0d98edadb490c",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "6e79338d2d28eb50f44c5505b9de781cb9dad5c0b0e0c76b390540c133db6019",
-        "size": 97857
+        "sha256": "1c1dd182948530ea3904569d36e3c65639e5acbb66b8e3fd708f0774934f1ee8",
+        "size": 107200
       }
     },
     {
       "path": "data/ui/seven_year_activity/main.unity3d",
       "type": "bundle",
-      "patchedSha256": "65a9c101efe3883af5d5d0f1e1632f194b0177035a5615452d8aa97adb0d2247",
-      "size": 4031612,
+      "patchedSha256": "431d5b2ea4a4a435f107b494e7543c903fb757bb306436dfdfbc627956fad83f",
+      "size": 4439275,
       "asset": "data__ui__seven_year_activity__main.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "7156119f1d220fb6b5872dee0526309acb7f34562966a34acdc26543ecf545ff",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "2e2bddc98d9dff8e3c0a1fd83f1b516a732ff02d0686be56dd5d3fb00d3bdafd",
-        "size": 4031694
+        "sha256": "4609b2e989c6c5d1c1ab26818bf5d05d779967a0c0b6482e723c28180b84e9ea",
+        "size": 4439373
       }
     },
     {
       "path": "data/ui/ship_detail.unity3d",
       "type": "bundle",
-      "patchedSha256": "b9c3813fa29f51ccefd12e0bb24ef52f76056420d54a1fa3b19e34c0492d7cf7",
-      "size": 1736286,
+      "patchedSha256": "3b897845d316421a198ddab839c7054349407dae7a22dcd0066c05e22c265e25",
+      "size": 1735761,
       "asset": "data__ui__ship_detail.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "6a0fe839fd96f393f646f78d72b39a2ba5fa28e992b87e2688bf0c944794aabc",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "173dfa7a7ed3b40b5deb8b75ac1931d69a2b67d24c9f0ff623c8dcc8c3a00ff1",
-        "size": 1736336
+        "sha256": "af38dd4d0b03a63f1a9c31c8b7563bff284dd9fb50be64f6d28797916ad0f646",
+        "size": 1735811
       }
     },
     {
       "path": "data/ui/six_year_activity.unity3d",
       "type": "bundle",
-      "patchedSha256": "6ef6c0f67d704850db10c76e859b2255affca3cb073328b9d8d6a5378dd16a2c",
-      "size": 847493,
+      "patchedSha256": "caf86ed08c584f351ab65d4bf476ff3031aeb03ffa7836889dd8a4d595702721",
+      "size": 857470,
       "asset": "data__ui__six_year_activity.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "75c719a8354db777c9761d96511c852e3d6c7dc1b862aac14fe7fe929984f9e3",
-      "release": "ko-0.2.24",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "ba01f3ee44452156057fdabfe26aa291af16d889878f2704ec510e81a9b5a3cb",
-        "size": 847527
+        "sha256": "d5641fc75ea009907b98e17d5ab3d66fed138f901f37e3b009ba27e66c23cffb",
+        "size": 857504
       }
     },
     {
       "path": "data/ui/six_year_activity/six_main_interface.unity3d",
       "type": "bundle",
-      "patchedSha256": "35c8a7193ba821cc85155cdeb2310d8636a29c5bf57c645aa66bb9cd64836f90",
-      "size": 18251584,
+      "patchedSha256": "4cb1f342294f6c6e144945b41428a701ab3bcf2c1c1104fb6d7729062f0e065d",
+      "size": 18592176,
       "asset": "data__ui__six_year_activity__six_main_interface.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "3819ee68babe19cc249a3be3dceabe4938439c2b1c464ba7bd27bdc9925241bc",
-      "release": "ko-0.1.5",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "a281b8a9f04250e9dd04779df1d68c203dd2a7a765cf267512537c2dc4b95f87",
-        "size": 18251890
+        "sha256": "0dd0e35601e21d937c549ebec26053f1dfdc8ed4e6cfd572cfba58c7b1d6c390",
+        "size": 18592482
       }
     },
     {
@@ -949,103 +962,103 @@
     {
       "path": "data/ui/strongattack.unity3d",
       "type": "bundle",
-      "patchedSha256": "c53c648e38ad6efbb233f4c7b7826347b2d8930381ba25e2cc6074dd79c43090",
-      "size": 9712242,
+      "patchedSha256": "a37ba248ad6c4bf25216827929d1fe1fb88d9c0ef4300722b657bbbb89602b76",
+      "size": 9911655,
       "asset": "data__ui__strongattack.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "fd7114cc9bb6137202531419a903ee57c65e1f83bd4d8e5b87947ba6fea097e6",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "4b4ff96a7c34afbd892599f5c5deca671f68df8a89ca14b5ca1139d6081671e1",
-        "size": 9712420
+        "sha256": "aaf8b2e628bcaf7e9c666f6450f5bfe3011eef512c31dc662186063bcd58d9fb",
+        "size": 9911833
       }
     },
     {
       "path": "data/ui/strongattack/strongattack_illustration.unity3d",
       "type": "bundle",
-      "patchedSha256": "f39d63deea3139297a54a693848d2513aaf574410a32df33966763b3c9e659f4",
-      "size": 114815,
+      "patchedSha256": "8853e99524ebef4d824dc60b1f2a896c7d4497d16482a2511840ea74f71e371b",
+      "size": 116726,
       "asset": "data__ui__strongattack__strongattack_illustration.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "3a91b2ec481fe45aaf801a6ac4900deeab1b1e4ab1a168f6f414643058d1bad4",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "a826838f9a5a0859c19a31b898405b795bf8c8deaf66d6a564c590552325acac",
-        "size": 114849
+        "sha256": "c45fb10e6572ca3495e2a116e6155927b3842a6f4997a5c9125375647483e31c",
+        "size": 116760
       }
     },
     {
       "path": "data/ui/strongattack/strongattack_reward.unity3d",
       "type": "bundle",
-      "patchedSha256": "3dff9dddf1f4ce92a48cb417da938060a6d1e08ebb74aff501770a2ca1ac0f7e",
-      "size": 134015,
+      "patchedSha256": "e3107954f11b3878ccf6f9ee6950e222d8f07a63fa98745ec42440263ecadd92",
+      "size": 136503,
       "asset": "data__ui__strongattack__strongattack_reward.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "2056c9e69e266059c8bbcb617f4d1630ca735abf1291c9d45cc79763f7a3fea2",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "14dac8086d8aaa75d42bdc2a5f2ac7c207e9272bba4eaedfc8d5fe7c119ad7ab",
-        "size": 134049
+        "sha256": "f7cb19bd94b01986446adc6215dd3d33d9cfe99e980c1e21e37e24b84dd8ce95",
+        "size": 136537
       }
     },
     {
       "path": "data/ui/tower/tower_buff.unity3d",
       "type": "bundle",
-      "patchedSha256": "103f45f8ec5484a130fd6eb2d4782e7268aeaf8294afbbadbca3472bd73781e9",
-      "size": 1249749,
+      "patchedSha256": "a7ebe67e5e94d0e1f66102ce8eac06fa4427479a3e11cb1c323e6d7bebde8c4f",
+      "size": 1253654,
       "asset": "data__ui__tower__tower_buff.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "5487ad24575844c38a511897bf482955164757d05890686c67a09fceb26d10ac",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "97e63973ff42d26ade0df8774979bed0b909663a18cd74110d2f149ea47b6cba",
-        "size": 1249799
+        "sha256": "3417fa3e34f8339c9b5eb23f1efc5cf273047bb69ea9932c65e3c47f0f2eb4d3",
+        "size": 1253704
       }
     },
     {
       "path": "data_cn/effect_cn/encounter_new.unity3d",
       "type": "bundle",
-      "patchedSha256": "361f9b7b064ac3a0e12f09aafdfd7921ce0c15db01e3e2ff483c9c7c447909fb",
-      "size": 327019,
+      "patchedSha256": "8147c2b1a38f25ff2ba254d02b27792a8b1173c14c29910ece7eacb7188c5523",
+      "size": 352287,
       "asset": "data_cn__effect_cn__encounter_new.unity3d.wsre",
       "required": false,
       "group": "battle",
       "baseSource": "apk",
       "baseSha256": "aaea15755b66743413d1940da632792a32f52dae57bdf857ff039be30e22ced7",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "9e87dbbd25c613ce24c10ecbfdb28ae4b1ca3df10060f1e5f11a6927a7366e81",
-        "size": 327053
+        "sha256": "4784b6e3f1203471fa0bff37353aa6ee8131d6c5dcfc13d3ab2625c75a84deca",
+        "size": 352321
       }
     },
     {
       "path": "data_cn/effect_cn/lock_the_enemy.unity3d",
       "type": "bundle",
-      "patchedSha256": "6b050c6aa52c68f46edb2f79ac30641729f764beabbf0149ac3de6594f0ea169",
-      "size": 257513,
+      "patchedSha256": "004dcb805b5379e34451370c2b9fb6cbc4b69ab67bb1373b08aab34854f376c5",
+      "size": 274893,
       "asset": "data_cn__effect_cn__lock_the_enemy.unity3d.wsre",
       "required": false,
       "group": "battle",
       "baseSource": "apk",
       "baseSha256": "9e1e2a187280ac5946aaf146a92879bb9273ed02dba14fb68673c7e6308878e6",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "9b12a3bb5f41310557428b20f21bfae65fa61a78c25ab43d269dc9a1f6afea82",
-        "size": 257547
+        "sha256": "a4b1adb7598f750cdb0d49ca9b65a5dd1c186d9c18bbd2f72bb04004052f0205",
+        "size": 274927
       }
     },
     {
@@ -1187,86 +1200,86 @@
     {
       "path": "data_cn/ui_cn/4th_event.unity3d",
       "type": "bundle",
-      "patchedSha256": "44befa1592c73fa6ac60b7d525afef3dbf23e4cd637948c700653344842675a4",
-      "size": 97506,
+      "patchedSha256": "95ae7383d6e6b4e23e4c536ef452856c69422c8d819ef029f6e89d6010b7f1e0",
+      "size": 130892,
       "asset": "data_cn__ui_cn__4th_event.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "628243789dd4472bb205044e1fea1126f86cac2ccd62b281b4cabac0251f6d0c",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "f44ee861707c54baea1af9c573202d09af3a570b9b276019fa71ee265fad7543",
-        "size": 97540
+        "sha256": "56472afecc3f1a33bbadf379035969ddb6e3bffc1c977e05e09ef32bb0d56e3d",
+        "size": 130926
       }
     },
     {
       "path": "data_cn/ui_cn/activity_ui.unity3d",
       "type": "bundle",
-      "patchedSha256": "26d953fb4be651402571724fce093205c19bdd433c3d8b5c2843968e02f7954b",
-      "size": 48245,
+      "patchedSha256": "b98c741c1a1ba7fc77480dff244ff0afcc708cd073f1c2044939ef0fb91d73df",
+      "size": 52882,
       "asset": "data_cn__ui_cn__activity_ui.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "de6420ac8279acfdefe02725f8642182c03a66b1b0c2eadeb75c22bb957026b5",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "c0b39e7a209608ca020730c055cff14c050ef760545b65463cc6cd09d8ce166e",
-        "size": 48279
+        "sha256": "9fb47b8e903821a22fc20392eded0f867200630524ddc09a786cc6fe9ba36c24",
+        "size": 52916
       }
     },
     {
       "path": "data_cn/ui_cn/bathroom.unity3d",
       "type": "bundle",
-      "patchedSha256": "e76b03daa12b944428810c299850e2221c0b3cf9bb21574565d7195d4edd37c1",
-      "size": 186487,
+      "patchedSha256": "687c6f208bc63247e8ea18d6af6bda8c17e5cff961c223fa18dddf02e28a6b3d",
+      "size": 393544,
       "asset": "data_cn__ui_cn__bathroom.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "9b3f7a0a412211b4668b839f73ddb75e77ee3b341ac2d58e4504af8e96d3ce09",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "7c39239b9d3e77037c3c56e58533424fb51ea53d6c8f2400d6fffccb73103503",
-        "size": 186521
+        "sha256": "d3c85581c59be2a80923f337bdb4332645f804c9d3cf39e823f37175f45c337e",
+        "size": 393578
       }
     },
     {
       "path": "data_cn/ui_cn/captain_room.unity3d",
       "type": "bundle",
-      "patchedSha256": "7692ee57c232743def9175138edda7e3aa117ee3089ac7eb04028589753478eb",
-      "size": 3819026,
+      "patchedSha256": "186c5a3cb538bf7db090465fc5a4e8a54d94bcb62cb840f1c758acdcdd60eb07",
+      "size": 4044342,
       "asset": "data_cn__ui_cn__captain_room.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "867f23ce7cb3af475687193667d1963846613d6779939d70fde204d1902ae11a",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "12f0dfec3dc4f8ba2d3d756a9336d3fcd4239fafcbd06864ec98eaccc9250438",
-        "size": 3819108
+        "sha256": "1e643ee55321cb43b5bfbf20f4a665c7fd282c8271a91a1b55979190acf9beb5",
+        "size": 4044424
       }
     },
     {
       "path": "data_cn/ui_cn/cinema.unity3d",
       "type": "bundle",
-      "patchedSha256": "ca03bb6f36670f8b381c986425270ae7097b60fcbd242568fe476b61337c4f13",
-      "size": 320433,
+      "patchedSha256": "5bfc75180bf6d605c028fc312333a9f0769363995549306a348a724f39eeda55",
+      "size": 376974,
       "asset": "data_cn__ui_cn__cinema.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "bfd4ade5be64b6f893233d84490ecccb489d3c20b069d8569a4d5d780e2c7322",
-      "release": "ko-0.1.5",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "cc4c9711a4887e8d982d7f5b0e43ff1ec40f162974586c1d33c16ff29a5792d2",
-        "size": 320467
+        "sha256": "fde066e769ef6829e83a8e8058053668ba47c8f9514d4ce3f928b86e09ae1dd8",
+        "size": 377008
       }
     },
     {
@@ -1306,69 +1319,69 @@
     {
       "path": "data_cn/ui_cn/fight/ui.unity3d",
       "type": "bundle",
-      "patchedSha256": "69448ecd554078fdcdd081f0f7c2e7b0e614b08107f73f8a803fe27b29017a30",
-      "size": 50738,
+      "patchedSha256": "06ea1b3f807095cf86d9da42d7a7dd44f764e92e764beaa83e56445edf488bbe",
+      "size": 65718,
       "asset": "data_cn__ui_cn__fight__ui.unity3d.wsre",
       "required": false,
       "group": "battle",
       "baseSource": "apk",
       "baseSha256": "81f5ffd73bee9829b02d51a5dd180e54b9dcdbf80b76b493f91f97f3f459d8be",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "8a2c1ae3194cf7ad000c52320c5126dfe272028459aec099be6d2102514fe104",
-        "size": 50772
+        "sha256": "79968eea2c6bb21ace615b8ffda459b297e4fb989877f93f66954904af1002fc",
+        "size": 65752
       }
     },
     {
       "path": "data_cn/ui_cn/language_ui.unity3d",
       "type": "bundle",
-      "patchedSha256": "28d31c929645a976ef9cebdfdcc0f20bac17f6be9785996bc1d71a29128432e3",
-      "size": 783452,
+      "patchedSha256": "b46bb61ce7f135b43b4ea26eedcc828fc3ccb00fe99dbc86ca967860f7c48460",
+      "size": 1661277,
       "asset": "data_cn__ui_cn__language_ui.unity3d.wsre",
       "required": false,
       "group": "common",
       "baseSource": "apk",
       "baseSha256": "c1db99519a984c689b21989fa951f800bdf743715028620c443d1f94412d7ff3",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "eee65b23ee0fc655df3116ab25a9d914f61d259ec2db677866e852d5f896b265",
-        "size": 783486
+        "sha256": "2b351922fea611b336430c6a5a1f891efd0ec1163c4bd7169be99985c432f694",
+        "size": 1661327
       }
     },
     {
       "path": "data_cn/ui_cn/living_areas.unity3d",
       "type": "bundle",
-      "patchedSha256": "63f5fe2514c4beb24e0a86b0feb8d7290470d518c9f6b89884d4d40fcad6e87b",
-      "size": 234726,
+      "patchedSha256": "f893f1de23b3086d9558b5ff19348ac9325019599d90ae61fbcb0e19d5e44e2b",
+      "size": 260668,
       "asset": "data_cn__ui_cn__living_areas.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "fe082dec6b937356affb7dcb6fa7a3c8fb84667d566b2a5d9cf8b2f391e6adbc",
-      "release": "ko-0.1.5",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "5c30a85b295fe6ba321c7fa7fc1ccc499cb6c2d47c669857879b0c91626506ce",
-        "size": 234760
+        "sha256": "bc8bcdad350342c88e4f2018f11afa0279eb0799c30602e74538b7d51c29dfb4",
+        "size": 260702
       }
     },
     {
       "path": "data_cn/ui_cn/main.unity3d",
       "type": "bundle",
-      "patchedSha256": "3525e2b0bb81f16dd26256034fe3d3864821dbd8396d5ff05cb5d388acd5cbac",
-      "size": 5393883,
+      "patchedSha256": "860f030076d0eed5dadb88d75cc23a586037a05c1b859340a71248c842322204",
+      "size": 10414135,
       "asset": "data_cn__ui_cn__main.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "00fb4c0f35381e8c0c91eb44796774eed168f3184e49f630c194c3de4e42f09b",
-      "release": "ko-0.2.14",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "bf1f93a69d4d4beb8b4bf76996a69927faa62fa5d7e32a5830a1ecf9fd919ec9",
-        "size": 5393997
+        "sha256": "c4f3721a545d6fa34b2d0309386f9bf95713730e7cc1bf6148fa730079cb8ab6",
+        "size": 10414313
       }
     },
     {
@@ -1408,69 +1421,69 @@
     {
       "path": "data_cn/ui_cn/restaurant.unity3d",
       "type": "bundle",
-      "patchedSha256": "62a7858a51b6681ee240d7f4ae0bf10d417a2384d022347f2b9a051d4723e55c",
-      "size": 363018,
+      "patchedSha256": "bdfc939bf12e353bb33b3fe71e4752e40283d36433ea515cb93663956936ec20",
+      "size": 665682,
       "asset": "data_cn__ui_cn__restaurant.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "784569f1a309b61e5d6abed1ec4f11f3a3ee61fbeaca2f9f417aa698fe8678ab",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "3af915b4502b13521d07d9272840c3746c61c8fb7221d0e2601580aaeaa4126a",
-        "size": 363052
+        "sha256": "3d223215106beed3bc3d30dbc18ce52a5cfca66359115c6404525f3c847e6716",
+        "size": 665716
       }
     },
     {
       "path": "data_cn/ui_cn/room.unity3d",
       "type": "bundle",
-      "patchedSha256": "d7ab471cd8c2b0ed70d06f2d643cf95c3aa80c80e2f4845f9e7e3b54be0cc2df",
-      "size": 97174,
+      "patchedSha256": "2eb9b40c4683aad9780c90fe4dcfe2daad66270b9ea122030c6e05dd74734663",
+      "size": 111693,
       "asset": "data_cn__ui_cn__room.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "6af89e7332b9d916454475f77de5097ffe6443138e8132468a49c223f09e624c",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "5c6205607a4986a498f6d7cd4665f09c0e6263671bcc0dbe3bd234412373f344",
-        "size": 97208
+        "sha256": "e947e166efde41429f1722ded51367a35a87a38817044354509218d04b4585c2",
+        "size": 111727
       }
     },
     {
       "path": "data_cn/ui_cn/school_open_view.unity3d",
       "type": "bundle",
-      "patchedSha256": "4c89ed18d5a1c8d0b227965584b24c09bd63d271fa333eb61c21144f38b8a858",
-      "size": 29372,
+      "patchedSha256": "a3c4ee8afbc6be707563cca70b48cb14bfbf55d1353f7bf4b3a8252031b14c98",
+      "size": 36151,
       "asset": "data_cn__ui_cn__school_open_view.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "91ee4ec3472624b302f5a78cd1147bd34dbb5181d9d2dc0e1e205b13de14856b",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "a2e2e2ff340c783266b0344cd7c1dc0c4703d785bbdc66fc43f3118a3eb01425",
-        "size": 29406
+        "sha256": "eeef68632dbaf20da4edcb275f03a1784a36cf2ccecfa6e32c386f65271c19f8",
+        "size": 36185
       }
     },
     {
       "path": "data_cn/ui_cn/ship.unity3d",
       "type": "bundle",
-      "patchedSha256": "cd2a6eb0ffd405389a3eba31c2aeea1380e9bad726c8dd38abde5ea0c0af3d80",
-      "size": 149487,
+      "patchedSha256": "b992bf84e0a6252205b27c0854c1dc2f24949066e4c0c15391826c3c7aaa3bbd",
+      "size": 153544,
       "asset": "data_cn__ui_cn__ship.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "8f1bbae79f0d2ce8e4b2f4c4e5bcd99e4c9de65095be03f2311392850945b1e9",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "d6e90687dcafaa43b149c8d84cac6e33aed9fd4acc2a4719d3b683fc4c68d6ae",
-        "size": 149521
+        "sha256": "a6f11761ac64a923db079e7ee77732f7dd08b09fdad874977490bc568a8a717f",
+        "size": 153578
       }
     },
     {
@@ -1493,69 +1506,69 @@
     {
       "path": "data_cn/ui_cn/six_year_activity/six_main_interface.unity3d",
       "type": "bundle",
-      "patchedSha256": "e534ef9a804ad3819983b415c06d7b5580e1541194b675a8c026d226f4b2717c",
-      "size": 104204,
+      "patchedSha256": "585efc29fa8bb47cbea1a846465e5e9712ce2da49628a642e5fa171c91a424e2",
+      "size": 167300,
       "asset": "data_cn__ui_cn__six_year_activity__six_main_interface.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "302d562244b641ec1e74427a2282d1354d235b01c1311bbf828fe49f6dc955a0",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "8227c9fdef8dbd30f7d6b5a14e51d6fe5819637fe9c663f404f85591a950ae1a",
-        "size": 104238
+        "sha256": "badcaa04fcb4b309354d56c755e2e78a8505237e2cb7864584e568518a81d11b",
+        "size": 167334
       }
     },
     {
       "path": "data_cn/ui_cn/special_task.unity3d",
       "type": "bundle",
-      "patchedSha256": "afce95058ca410ae82bbf689ea1d0dae02af1b203cd4ffaeda564bb366b45933",
-      "size": 50444,
+      "patchedSha256": "039ff8a12e451193df34d0624c69142bf5229cb5cc82bb50f6a228cccf8043bd",
+      "size": 63294,
       "asset": "data_cn__ui_cn__special_task.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "2f4358fd85980a848902883f9f67ed54429b4b406a31ad9bc60519b8afb6c05e",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "fd4e5d63accb0dfa67fbe851fc5d0efeaaaace9cd88e7ac385a852c48b5bf8dc",
-        "size": 50478
+        "sha256": "9602e601ef348b980beaab6381780777ca2ebe7404fe7f9178a42642e7a6527f",
+        "size": 63328
       }
     },
     {
       "path": "data_cn/ui_cn/strongattack.unity3d",
       "type": "bundle",
-      "patchedSha256": "6c2dc6e42b7041664441981a73fad359be53a834c3ef2b6d44e2017b4faa6644",
-      "size": 537600,
+      "patchedSha256": "1e69601461fc51bb32619596e0cb85d19cfb1ea4cd979afcd03dc15650784cb0",
+      "size": 696103,
       "asset": "data_cn__ui_cn__strongattack.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "d44af7f16a7080a88c561f4eab537e686e44df7b0ea114a4cfdd838d87962450",
-      "release": "ko-0.2.28.test",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "40823083d8ec12ac42aee3fe78d8100203c60d8c9a78f7de378c311556122f1b",
-        "size": 537634
+        "sha256": "10ac9031c2e122b71f5f3e45cad488b8dab2d4b471acb2c2b620ea25475a48e9",
+        "size": 696137
       }
     },
     {
       "path": "data_cn/ui_cn/support_card/room.unity3d",
       "type": "bundle",
-      "patchedSha256": "db8bd50a3519d897e36370e6247545174fd2d8632f1761ae308276a860a7e53a",
-      "size": 354363,
+      "patchedSha256": "a18ccb14f6e33f6cdc0e97b2607def042cce5d85ef987437c77f47edd889bb79",
+      "size": 419490,
       "asset": "data_cn__ui_cn__support_card__room.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "03e2a8c2a5baeca4471e6015d76d2ff59fed4629071c5c6c7f47b3ac0474cd1d",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "59f18b95a47b7f571e2f4e2b796763d20e58b668bfcffa1697204558578fc5a6",
-        "size": 354397
+        "sha256": "8e8215f36d722a015ad5bb31f1128b04cd1da380dd1400c3afd757ec4b458fa2",
+        "size": 419524
       }
     },
     {
@@ -1578,65 +1591,78 @@
     {
       "path": "data_cn/ui_cn/teacher.unity3d",
       "type": "bundle",
-      "patchedSha256": "55c959258e23cd9e398ea4bd3dcddf106dd621721f24ae0c559adb531c6013fb",
-      "size": 28231,
+      "patchedSha256": "fcafecfcf99fba718843a80ecde2ee43c82f732b903be7fbb2cc84b433eef558",
+      "size": 23853,
       "asset": "data_cn__ui_cn__teacher.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "26a755ae34c2c616463a90b08efcb87043b9fe61d766dbb511c1ea505bc4a5e2",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "ab86688d217a90a743311dfef73eedb6624beb2112bdaaf5d3a227977a4d1e37",
-        "size": 28265
+        "sha256": "cf7c7a72e5596cdb963fa605b69d3afc58cd87d284e1e4d64e1b775b9d08f542",
+        "size": 23887
       }
     },
     {
       "path": "data_cn/ui_cn/tower.unity3d",
       "type": "bundle",
-      "patchedSha256": "cf736641957e1d52f474d0fc07871a96eda9aef5331238d3024a886414b63274",
-      "size": 158835,
+      "patchedSha256": "3d4eb9bbeb499fd0835c1569881bba1e66e15b720c95f181ab0158b55153c210",
+      "size": 248595,
       "asset": "data_cn__ui_cn__tower.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "406a13bbc7123a98291d7ad1082ca96d2245927556c664c34c7369906592a319",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "3227373fa9803ee80c58bf5a5c2d6f6caa806c2b7f6cff1902f20b3e4d069942",
-        "size": 158869
+        "sha256": "3ca021cfbe20e6e3bc5e6219034ce0343ed4f739f407dbe666468020ded7e74b",
+        "size": 248629
       }
     },
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "918b72ec1437ef7e2e29cb1260154706a942d0bdf58074d6fd94dca649f585b4",
-      "size": 15909138,
+      "patchedSha256": "da0dee052b1c98489778040fa0691a17efd61e1dd2afc4236ed19e5c901e04da",
+      "size": 15909070,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
-      "release": "ko-0.2.30",
+      "release": "ko-0.2.31",
       "enc": {
         "keyId": 1,
-        "sha256": "d7f3f83c615530fe5f4c3c77c4a3096b334e158512d6b7c285c9c344d20609c4",
-        "size": 15909412
+        "sha256": "cf1b056ecac78af9466a64e950fcaf1068c108f9ce794967fffa07d49cbc78f3",
+        "size": 15909344
       },
       "packs": [
         {
           "kind": "full",
           "base": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
-          "entries": 45,
+          "entries": 46,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "ko-0.2.30",
-          "size": 785201,
+          "release": "ko-0.2.31",
+          "size": 788222,
           "enc": {
             "keyId": 1,
-            "sha256": "8df76a117b250858692a72e91de9d549f338c35463b6bb3b9287f9b40c7d5595",
-            "size": 785235
+            "sha256": "d643e78e2601aee7104fc519f8a15d151e86d8d66d805f82e8f9edd55355cfab",
+            "size": 788256
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "918b72ec1437ef7e2e29cb1260154706a942d0bdf58074d6fd94dca649f585b4",
+          "entries": 1,
+          "asset": "script.script.from-0.2.30.pack.zip.wsre",
+          "release": "ko-0.2.31",
+          "size": 3382,
+          "enc": {
+            "keyId": 1,
+            "sha256": "737a2c17a992570825571b1a837769711a9335a5054ab877c260e8c7ebcc51a6",
+            "size": 3416
           }
         }
       ]
@@ -1774,14 +1800,34 @@
       "path": "data/ui/captain_room.unity3d"
     },
     {
+      "sha256": "41f79502a137c44ea080c164c038696ca8721ca94f183e882a9ba6b19523e856",
+      "size": 999823,
+      "path": "data/ui/common.unity3d"
+    },
+    {
       "sha256": "ad301759d96a404e6e25bac35e04513260451f2ef5732551823849f0595ef28c",
       "size": 432720,
       "path": "data/ui/friend.unity3d"
     },
     {
+      "sha256": "59e30e779fb3826dcd62275350ba0128b31b5bb1bd878194ff688abe65bcda79",
+      "size": 1363561,
+      "path": "data/ui/furniturecase.unity3d"
+    },
+    {
       "sha256": "60029b32f485cb958d9b08d93526a5d2121c57710825e49cf2981c99130af19d",
       "size": 2284946,
       "path": "data/ui/guide_pic.unity3d"
+    },
+    {
+      "sha256": "1573288f908ab3e13593d71b87d13ab90e2f5d00ae5669ac312a1e18a32d3dfc",
+      "size": 1283529,
+      "path": "data/ui/living_areas.unity3d"
+    },
+    {
+      "sha256": "86bc771a4ec165e95d5bfd776add0b1e5eb3828ab8dc2d9e54b4f14ba89109b3",
+      "size": 96172,
+      "path": "data/ui/normal_war_event/buff_store.unity3d"
     },
     {
       "sha256": "9ccd136b5645d09fd236c4a78826282470c8e51b2069c4074f228ac003be3b06",
@@ -1799,9 +1845,19 @@
       "path": "data/ui/restaurant.unity3d"
     },
     {
+      "sha256": "f61eb06a3275cdc1f7ef3d6df03c50b35260425e0a88d216ae906420a6928d76",
+      "size": 1562101,
+      "path": "data/ui/ribbon.unity3d"
+    },
+    {
       "sha256": "905f5a7f74f60c7c4232aad92e5e2ec56f8480c6e344d918608f0db865bca44f",
       "size": 997753,
       "path": "data/ui/score_event/main.unity3d"
+    },
+    {
+      "sha256": "c90013ed5b9e232b15dabb05e132fd15b0fdfeecf4143dbc1d8d6cbe1a106a88",
+      "size": 97823,
+      "path": "data/ui/secretary.unity3d"
     },
     {
       "sha256": "7ab3a2563ee849ef1d634f061aeb107aadc4905d1ad4e8ecd62494d57952000e",
@@ -1809,14 +1865,54 @@
       "path": "data/ui/seven_year_activity/main.unity3d"
     },
     {
+      "sha256": "b9c3813fa29f51ccefd12e0bb24ef52f76056420d54a1fa3b19e34c0492d7cf7",
+      "size": 1736286,
+      "path": "data/ui/ship_detail.unity3d"
+    },
+    {
       "sha256": "396b5a28b54d2c80be5834d6263ddc08ceba5fbf484614766914570fe57dde8a",
       "size": 847740,
       "path": "data/ui/six_year_activity.unity3d"
     },
     {
+      "sha256": "35c8a7193ba821cc85155cdeb2310d8636a29c5bf57c645aa66bb9cd64836f90",
+      "size": 18251584,
+      "path": "data/ui/six_year_activity/six_main_interface.unity3d"
+    },
+    {
       "sha256": "a69a7a29011ea238530eacd78963a576796301426c16121cb62a0894340e6e19",
       "size": 18249565,
       "path": "data/ui/six_year_activity/six_main_interface.unity3d"
+    },
+    {
+      "sha256": "c53c648e38ad6efbb233f4c7b7826347b2d8930381ba25e2cc6074dd79c43090",
+      "size": 9712242,
+      "path": "data/ui/strongattack.unity3d"
+    },
+    {
+      "sha256": "f39d63deea3139297a54a693848d2513aaf574410a32df33966763b3c9e659f4",
+      "size": 114815,
+      "path": "data/ui/strongattack/strongattack_illustration.unity3d"
+    },
+    {
+      "sha256": "3dff9dddf1f4ce92a48cb417da938060a6d1e08ebb74aff501770a2ca1ac0f7e",
+      "size": 134015,
+      "path": "data/ui/strongattack/strongattack_reward.unity3d"
+    },
+    {
+      "sha256": "103f45f8ec5484a130fd6eb2d4782e7268aeaf8294afbbadbca3472bd73781e9",
+      "size": 1249749,
+      "path": "data/ui/tower/tower_buff.unity3d"
+    },
+    {
+      "sha256": "361f9b7b064ac3a0e12f09aafdfd7921ce0c15db01e3e2ff483c9c7c447909fb",
+      "size": 327019,
+      "path": "data_cn/effect_cn/encounter_new.unity3d"
+    },
+    {
+      "sha256": "6b050c6aa52c68f46edb2f79ac30641729f764beabbf0149ac3de6594f0ea169",
+      "size": 257513,
+      "path": "data_cn/effect_cn/lock_the_enemy.unity3d"
     },
     {
       "sha256": "dadec77bee81bd5e01def8597c75fc4360a1b6a0df84247134e349559f0e7556",
@@ -1834,8 +1930,28 @@
       "path": "data_cn/ui_cn/4th_event.unity3d"
     },
     {
+      "sha256": "26d953fb4be651402571724fce093205c19bdd433c3d8b5c2843968e02f7954b",
+      "size": 48245,
+      "path": "data_cn/ui_cn/activity_ui.unity3d"
+    },
+    {
+      "sha256": "e76b03daa12b944428810c299850e2221c0b3cf9bb21574565d7195d4edd37c1",
+      "size": 186487,
+      "path": "data_cn/ui_cn/bathroom.unity3d"
+    },
+    {
+      "sha256": "7692ee57c232743def9175138edda7e3aa117ee3089ac7eb04028589753478eb",
+      "size": 3819026,
+      "path": "data_cn/ui_cn/captain_room.unity3d"
+    },
+    {
       "sha256": "acba2d3a7d421df5898a7845e59990ad7206caef6a966d50c4fa000d1e0bff8d",
       "size": 202803,
+      "path": "data_cn/ui_cn/cinema.unity3d"
+    },
+    {
+      "sha256": "ca03bb6f36670f8b381c986425270ae7097b60fcbd242568fe476b61337c4f13",
+      "size": 320433,
       "path": "data_cn/ui_cn/cinema.unity3d"
     },
     {
@@ -1849,8 +1965,18 @@
       "path": "data_cn/ui_cn/fight/ui.unity3d"
     },
     {
+      "sha256": "28d31c929645a976ef9cebdfdcc0f20bac17f6be9785996bc1d71a29128432e3",
+      "size": 783452,
+      "path": "data_cn/ui_cn/language_ui.unity3d"
+    },
+    {
       "sha256": "3f1e76df1942c6d0a2ee52db4cb0de3a434295fe1440c6fd1ea34bb3945a5ac5",
       "size": 234371,
+      "path": "data_cn/ui_cn/living_areas.unity3d"
+    },
+    {
+      "sha256": "63f5fe2514c4beb24e0a86b0feb8d7290470d518c9f6b89884d4d40fcad6e87b",
+      "size": 234726,
       "path": "data_cn/ui_cn/living_areas.unity3d"
     },
     {
@@ -1864,9 +1990,34 @@
       "path": "data_cn/ui_cn/remake.unity3d"
     },
     {
+      "sha256": "62a7858a51b6681ee240d7f4ae0bf10d417a2384d022347f2b9a051d4723e55c",
+      "size": 363018,
+      "path": "data_cn/ui_cn/restaurant.unity3d"
+    },
+    {
+      "sha256": "d7ab471cd8c2b0ed70d06f2d643cf95c3aa80c80e2f4845f9e7e3b54be0cc2df",
+      "size": 97174,
+      "path": "data_cn/ui_cn/room.unity3d"
+    },
+    {
+      "sha256": "4c89ed18d5a1c8d0b227965584b24c09bd63d271fa333eb61c21144f38b8a858",
+      "size": 29372,
+      "path": "data_cn/ui_cn/school_open_view.unity3d"
+    },
+    {
       "sha256": "320b145c178bf5024b23326a05486872dce3a8204e4f45cfc95cfdc3fde03203",
       "size": 146364,
       "path": "data_cn/ui_cn/ship.unity3d"
+    },
+    {
+      "sha256": "e534ef9a804ad3819983b415c06d7b5580e1541194b675a8c026d226f4b2717c",
+      "size": 104204,
+      "path": "data_cn/ui_cn/six_year_activity/six_main_interface.unity3d"
+    },
+    {
+      "sha256": "afce95058ca410ae82bbf689ea1d0dae02af1b203cd4ffaeda564bb366b45933",
+      "size": 50444,
+      "path": "data_cn/ui_cn/special_task.unity3d"
     },
     {
       "sha256": "05503986941ce6995f61e6baec5e2bc783a6d6b6bfa4a51a5f199d7bd4059d61",
@@ -1874,9 +2025,24 @@
       "path": "data_cn/ui_cn/strongattack.unity3d"
     },
     {
+      "sha256": "db8bd50a3519d897e36370e6247545174fd2d8632f1761ae308276a860a7e53a",
+      "size": 354363,
+      "path": "data_cn/ui_cn/support_card/room.unity3d"
+    },
+    {
       "sha256": "e790bcf6758a5ee3c8f5a623c6c8a903b03a252af2ad4202e2b30308b2ecfed8",
       "size": 50155,
       "path": "data_cn/ui_cn/tactics.unity3d"
+    },
+    {
+      "sha256": "55c959258e23cd9e398ea4bd3dcddf106dd621721f24ae0c559adb531c6013fb",
+      "size": 28231,
+      "path": "data_cn/ui_cn/teacher.unity3d"
+    },
+    {
+      "sha256": "cf736641957e1d52f474d0fc07871a96eda9aef5331238d3024a886414b63274",
+      "size": 158835,
+      "path": "data_cn/ui_cn/tower.unity3d"
     },
     {
       "sha256": "0179e3e5a7604584ef596d5c7ac3f57cf77a9687ab20ec8dd1e2a0227fb9f98d",
@@ -2077,9 +2243,99 @@
       "sha256": "7f400f3f0649ceb448bd4a5255a6a54eabcaa92a686b1d2382e4e47bf16823c8",
       "size": 16133220,
       "path": "script.script"
+    },
+    {
+      "sha256": "0e7a3b75eb82e6df85a622e14d5395a6709e1805a7272f890ec591c646a2c10e",
+      "size": 130903572,
+      "path": "config.conf"
+    },
+    {
+      "sha256": "2feaf52fe2a1c16fb8d318c7ce97e69f5c4c873b21ac8c94b35e265154311bd5",
+      "size": 26327,
+      "path": "data/effect/spine/warning_down_effect.unity3d"
+    },
+    {
+      "sha256": "3490be770b19f4c1800273791d814794e9676a9266c2fef228e28785a87e7e6c",
+      "size": 26841,
+      "path": "data/effect/spine/warning_up_effect.unity3d"
+    },
+    {
+      "sha256": "92ba7d9719ba0423fb39adad26e28bda96ef563e984a47288402b0eb259609fa",
+      "size": 578211,
+      "path": "data/ui/activity/main.unity3d"
+    },
+    {
+      "sha256": "6cb8e0ae7a17e61bcfca3e203ed4cec89dd0e460730745d3b0491dee0ac4fa8c",
+      "size": 2278673,
+      "path": "data/ui/guide_pic.unity3d"
+    },
+    {
+      "sha256": "5bde109523d5b04937ff9a7d1cd72f150ba91ad577da6c15defe9d9a91b3184f",
+      "size": 1212074,
+      "path": "data/ui/pve.unity3d"
+    },
+    {
+      "sha256": "7ccdceb76b7195c3ce41b25dc6cf739f47a05ed5836a7b24f54a95ba2f02f8f1",
+      "size": 3974039,
+      "path": "data/ui/restaurant.unity3d"
+    },
+    {
+      "sha256": "82db7ecd70f4f77c4a7967a9c92f391ba4c40c4cc10df351afde1469fd093344",
+      "size": 1002981,
+      "path": "data/ui/score_event/main.unity3d"
+    },
+    {
+      "sha256": "65a9c101efe3883af5d5d0f1e1632f194b0177035a5615452d8aa97adb0d2247",
+      "size": 4031612,
+      "path": "data/ui/seven_year_activity/main.unity3d"
+    },
+    {
+      "sha256": "6ef6c0f67d704850db10c76e859b2255affca3cb073328b9d8d6a5378dd16a2c",
+      "size": 847493,
+      "path": "data/ui/six_year_activity.unity3d"
+    },
+    {
+      "sha256": "44befa1592c73fa6ac60b7d525afef3dbf23e4cd637948c700653344842675a4",
+      "size": 97506,
+      "path": "data_cn/ui_cn/4th_event.unity3d"
+    },
+    {
+      "sha256": "69448ecd554078fdcdd081f0f7c2e7b0e614b08107f73f8a803fe27b29017a30",
+      "size": 50738,
+      "path": "data_cn/ui_cn/fight/ui.unity3d"
+    },
+    {
+      "sha256": "3525e2b0bb81f16dd26256034fe3d3864821dbd8396d5ff05cb5d388acd5cbac",
+      "size": 5393883,
+      "path": "data_cn/ui_cn/main.unity3d"
+    },
+    {
+      "sha256": "cd2a6eb0ffd405389a3eba31c2aeea1380e9bad726c8dd38abde5ea0c0af3d80",
+      "size": 149487,
+      "path": "data_cn/ui_cn/ship.unity3d"
+    },
+    {
+      "sha256": "6c2dc6e42b7041664441981a73fad359be53a834c3ef2b6d44e2017b4faa6644",
+      "size": 537600,
+      "path": "data_cn/ui_cn/strongattack.unity3d"
+    },
+    {
+      "sha256": "918b72ec1437ef7e2e29cb1260154706a942d0bdf58074d6fd94dca649f585b4",
+      "size": 15909138,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "0.2.31",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "src": "g",
+          "text": "그림 속 글자를 또렷하게 고치고, 공정국 말투와 일부 문구를 다듬음"
+        }
+      ]
+    },
     {
       "version": "0.2.30",
       "date": "2026-12-24",
@@ -2191,24 +2447,6 @@
         {
           "src": "t",
           "text": "일부 대사에서 낱말이 깨져 나오던 문제(생사령관시죠 → 생각하시죠, 착지휘관진 → 착각하진, 각하은 → 각하는 등)를 고침"
-        }
-      ]
-    },
-    {
-      "version": "0.2.17",
-      "date": "2026-11-19",
-      "items": [
-        {
-          "src": "t",
-          "text": "같은 함선이 화면마다 다르게 나오던 이름을 확정 표기로 통일(곤고·애머시스트 등)하고, 건조 목록·검열판에서 오제우·레오파르트가 신요·다쓰타로 나오던 문제를 고침"
-        },
-        {
-          "src": "t",
-          "text": "함번으로 된 함선 이름(U-47·U-1206 등)을 게임 원문 꼴인 하이픈 표기로 통일함(이름·대사·도감·스킬 설명)"
-        },
-        {
-          "src": "t",
-          "text": "이201(伊-201) 검열판 이름이 한자로 나오던 문제를 고침"
         }
       ]
     }
