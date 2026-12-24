@@ -13,7 +13,7 @@
       "label": "한국어",
       "kind": "patch",
       "manifest": "ko/manifest.json",
-      "version": "0.2.29.test"
+      "version": "0.2.30"
     },
     {
       "code": "en",
