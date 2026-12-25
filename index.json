@@ -20,7 +20,7 @@
       "label": "English",
       "kind": "patch",
       "manifest": "en/manifest.json",
-      "version": "0.1.24.test"
+      "version": "0.1.25"
     }
   ],
   "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.19"
