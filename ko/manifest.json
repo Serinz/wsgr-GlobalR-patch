@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "0.2.31",
-  "built": "2026-12-24T22:33:07+09:00",
-  "release": "ko-0.2.31",
+  "version": "0.2.32",
+  "built": "2026-12-25T15:17:51+09:00",
+  "release": "ko-0.2.32",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "1710f7f8755f073fbe6475932ec2133df01f2bc9cab7b7c09b9ce2c892e149fb",
-      "size": 130904642,
+      "patchedSha256": "69374d80827d4f36003558b6b4df7834e7ad2261704dd32fb244cd40cf64ebdb",
+      "size": 130929073,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
-      "release": "ko-0.2.31",
+      "release": "ko-0.2.32",
       "enc": {
         "keyId": 1,
-        "sha256": "2a978ff85723b21194809ad845de6454c2d037c3dc558215e5e839659a3404b3",
-        "size": 130906660
+        "sha256": "e54349db8e44422e8bdfb2d3dd4db41f7afda62eb221cf6265664bd54b2c4a6e",
+        "size": 130931091
       },
       "packs": [
         {
@@ -35,25 +35,25 @@
           "base": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
           "entries": 129,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "ko-0.2.31",
-          "size": 8025253,
+          "release": "ko-0.2.32",
+          "size": 8026873,
           "enc": {
             "keyId": 1,
-            "sha256": "78d5cfd23a2e3dad165e4b2480258c73942f398e78354b5a2d3c5b0a24cb634c",
-            "size": 8025399
+            "sha256": "148756278b1cbf0ccace16f980579694f0c70f4c2b623ebe900d7e7842e1a71c",
+            "size": 8027019
           }
         },
         {
           "kind": "hotfix",
-          "base": "0e7a3b75eb82e6df85a622e14d5395a6709e1805a7272f890ec591c646a2c10e",
-          "entries": 4,
-          "asset": "config.conf.from-0.2.30.pack.zip.wsre",
-          "release": "ko-0.2.31",
-          "size": 3496681,
+          "base": "1710f7f8755f073fbe6475932ec2133df01f2bc9cab7b7c09b9ce2c892e149fb",
+          "entries": 105,
+          "asset": "config.conf.from-0.2.31.pack.zip.wsre",
+          "release": "ko-0.2.32",
+          "size": 7632626,
           "enc": {
             "keyId": 1,
-            "sha256": "9823113cd2f45f36c3519dc686c28b3a7298881c76f358c7dc9b7ce2943d14e6",
-            "size": 3496763
+            "sha256": "1cd558841af45b272760b95547a3fba21aba0895af34afca874da326bcb5954d",
+            "size": 7632772
           }
         }
       ]
@@ -656,18 +656,18 @@
     {
       "path": "data/ui/fight/skill.unity3d",
       "type": "bundle",
-      "patchedSha256": "2b79503558b193b35a908b62d9cb25030b47a15d702396c416554931356dfb12",
-      "size": 1396402,
+      "patchedSha256": "9b8aa95ff8c45aa5f85e9dd61349da6fae63e0deb6fec8aaf8237e5449237756",
+      "size": 1692365,
       "asset": "data__ui__fight__skill.unity3d.wsre",
       "required": false,
       "group": "battle",
       "baseSource": "files",
       "baseSha256": "54cc291a56a50bca4481e7f625477304f18b75f45771c3b1e2b248cadaf6dda4",
-      "release": "ko-0.2.25",
+      "release": "ko-0.2.32",
       "enc": {
         "keyId": 1,
-        "sha256": "bc21f3cdb540f7e4354ba9474ad99b2299add95df3b34203e1ed3825c4356a10",
-        "size": 1396452
+        "sha256": "ee1ec3e9b8186936f06041c79828473aebc1858ce3513d2f965a87d264157037",
+        "size": 1692415
       }
     },
     {
@@ -1625,18 +1625,18 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "da0dee052b1c98489778040fa0691a17efd61e1dd2afc4236ed19e5c901e04da",
-      "size": 15909070,
+      "patchedSha256": "43808d9f896717935b2119ea1451401fd1fe5f4012867423c2bbfb71b98979ba",
+      "size": 15909106,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
-      "release": "ko-0.2.31",
+      "release": "ko-0.2.32",
       "enc": {
         "keyId": 1,
-        "sha256": "cf1b056ecac78af9466a64e950fcaf1068c108f9ce794967fffa07d49cbc78f3",
-        "size": 15909344
+        "sha256": "76f382f6b9a57f9b1348eeddb2900d3499e0a08b3fdd376f1edeef20eaacb1b4",
+        "size": 15909380
       },
       "packs": [
         {
@@ -1644,25 +1644,25 @@
           "base": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
           "entries": 46,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "ko-0.2.31",
-          "size": 788222,
+          "release": "ko-0.2.32",
+          "size": 788231,
           "enc": {
             "keyId": 1,
-            "sha256": "d643e78e2601aee7104fc519f8a15d151e86d8d66d805f82e8f9edd55355cfab",
-            "size": 788256
+            "sha256": "b2f4de5eb84e0f25f2a8ba4d3ef568b5185b330eaa9b2c7827d5dc382fb45704",
+            "size": 788265
           }
         },
         {
           "kind": "hotfix",
-          "base": "918b72ec1437ef7e2e29cb1260154706a942d0bdf58074d6fd94dca649f585b4",
-          "entries": 1,
-          "asset": "script.script.from-0.2.30.pack.zip.wsre",
-          "release": "ko-0.2.31",
-          "size": 3382,
+          "base": "da0dee052b1c98489778040fa0691a17efd61e1dd2afc4236ed19e5c901e04da",
+          "entries": 2,
+          "asset": "script.script.from-0.2.31.pack.zip.wsre",
+          "release": "ko-0.2.32",
+          "size": 147498,
           "enc": {
             "keyId": 1,
-            "sha256": "737a2c17a992570825571b1a837769711a9335a5054ab877c260e8c7ebcc51a6",
-            "size": 3416
+            "sha256": "b06301b1b01ce9ff415a67f555ff64b7739a823380a19ace33a942e71f89d663",
+            "size": 147532
           }
         }
       ]
@@ -2323,9 +2323,34 @@
       "sha256": "918b72ec1437ef7e2e29cb1260154706a942d0bdf58074d6fd94dca649f585b4",
       "size": 15909138,
       "path": "script.script"
+    },
+    {
+      "sha256": "1710f7f8755f073fbe6475932ec2133df01f2bc9cab7b7c09b9ce2c892e149fb",
+      "size": 130904642,
+      "path": "config.conf"
+    },
+    {
+      "sha256": "2b79503558b193b35a908b62d9cb25030b47a15d702396c416554931356dfb12",
+      "size": 1396402,
+      "path": "data/ui/fight/skill.unity3d"
+    },
+    {
+      "sha256": "da0dee052b1c98489778040fa0691a17efd61e1dd2afc4236ed19e5c901e04da",
+      "size": 15909070,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "0.2.32",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "src": "t",
+          "text": "함선 소개·스킬·이야기 번역을 다시 다듬고, 스킬 컷인 글자를 크고 또렷하게 고침"
+        }
+      ]
+    },
     {
       "version": "0.2.31",
       "date": "2026-12-24",
@@ -2437,16 +2462,6 @@
         {
           "src": "g",
           "text": "게임 0.0.644.1 대응: 가구 창고 화면 묶음을 새 판 기준으로 다시 만듦(제목·안내문 겹침 조정 유지)"
-        }
-      ]
-    },
-    {
-      "version": "0.2.18",
-      "date": "2026-11-19",
-      "items": [
-        {
-          "src": "t",
-          "text": "일부 대사에서 낱말이 깨져 나오던 문제(생사령관시죠 → 생각하시죠, 착지휘관진 → 착각하진, 각하은 → 각하는 등)를 고침"
         }
       ]
     }
