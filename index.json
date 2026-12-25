@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minAppVersion": 55,
+  "minAppVersion": 56,
   "notice": "",
   "languages": [
     {
@@ -24,14 +24,24 @@
     }
   ],
   "assetRepo": "Serinz/wsgr-GlobalR-data",
-  "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.22",
+  "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.23",
   "app": {
-    "code": 55,
-    "name": "0.13.22",
-    "url": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/download/app-0.13.22/wsgrGlobalR-0.13.22.apk",
-    "sha256": "89cba4ed89e534fd01304b5031e9939c35cd6c2704452216d558e7019d7c91cf",
-    "size": 3974795,
+    "code": 56,
+    "name": "0.13.23",
+    "url": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/download/app-0.13.23/wsgrGlobalR-0.13.23.apk",
+    "sha256": "6c6105ec2816b89ce234856b3c43a648f06cd26a0f6f90824a92e13dcf22a3b3",
+    "size": 3975671,
     "changes": [
+      {
+        "code": 56,
+        "name": "0.13.23",
+        "ko": [
+          "도움말에 배포 페이지 바로가기 추가"
+        ],
+        "en": [
+          "Added a link to the release page in Help"
+        ]
+      },
       {
         "code": 55,
         "name": "0.13.22",
