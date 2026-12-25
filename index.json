@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "minAppVersion": 56,
+  "minAppVersion": 57,
   "notice": "",
   "languages": [
     {
@@ -24,14 +24,24 @@
     }
   ],
   "assetRepo": "Serinz/wsgr-GlobalR-data",
-  "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.23",
+  "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.24",
   "app": {
-    "code": 56,
-    "name": "0.13.23",
-    "url": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/download/app-0.13.23/wsgrGlobalR-0.13.23.apk",
-    "sha256": "6c6105ec2816b89ce234856b3c43a648f06cd26a0f6f90824a92e13dcf22a3b3",
-    "size": 3975671,
+    "code": 57,
+    "name": "0.13.24",
+    "url": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/download/app-0.13.24/wsgrGlobalR-0.13.24.apk",
+    "sha256": "271f872a0703b62b08a2f702dc8458fbcd2dacda6eab350951a0d1665be05933",
+    "size": 3976287,
     "changes": [
+      {
+        "code": 57,
+        "name": "0.13.24",
+        "ko": [
+          "게임을 껐는데도 실행 중으로 보이던 문제 수정"
+        ],
+        "en": [
+          "Fixed the game showing as running after it was closed"
+        ]
+      },
       {
         "code": 56,
         "name": "0.13.23",
