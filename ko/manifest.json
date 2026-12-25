@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "0.2.32",
-  "built": "2026-12-25T15:17:51+09:00",
-  "release": "ko-0.2.32",
+  "version": "0.2.33",
+  "built": "2026-12-25T21:37:05+09:00",
+  "release": "ko-0.2.33",
   "target": {
     "versions": [
       {
@@ -110,6 +110,40 @@
       }
     },
     {
+      "path": "data/prefab/game/abyss_select_member.unity3d",
+      "type": "bundle",
+      "patchedSha256": "728980605fa53dc3aa382f7fd04b6bfdf0c3ba9533d6a2d7a68aba29c90a81c9",
+      "size": 15696,
+      "asset": "data__prefab__game__abyss_select_member.unity3d.wsre",
+      "required": false,
+      "group": "event",
+      "baseSource": "files",
+      "baseSha256": "1e1f7764da7d637149d1bf85fcbb2a0aaa151b0e1aafa5150b562f2a2c639c8d",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "40aaeff0089d7e1b1d0a923368b7a9658daf16e845ded9f7eb102195e0c75f8d",
+        "size": 15730
+      }
+    },
+    {
+      "path": "data/prefab/game/achievement.unity3d",
+      "type": "bundle",
+      "patchedSha256": "df8ce8b88a5d5059a52b0120fcd565a9ba115caf2544ac1ebe8850945a33c913",
+      "size": 25190,
+      "asset": "data__prefab__game__achievement.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "a222105a9bb100fa9ff8c8eb05f707e15062d5fe3620003b8b0a879401ff046d",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "c7376d9a194c81ed403ea53463d4236ebf062be4e72bcb469a0d21d0a8097c0b",
+        "size": 25224
+      }
+    },
+    {
       "path": "data/prefab/game/answer_award.unity3d",
       "type": "bundle",
       "patchedSha256": "04bda33e33ae263a46a37d0b2c81cd7855eaa7b99eea553759c738c5701197fa",
@@ -161,20 +195,173 @@
       }
     },
     {
+      "path": "data/prefab/game/change_skin_panel.unity3d",
+      "type": "bundle",
+      "patchedSha256": "93fe48dac1ace7ce63ad8a8ce1f9a2dc8adf9ca41c71c13a92d2fdd3dd1c59af",
+      "size": 15874,
+      "asset": "data__prefab__game__change_skin_panel.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "e0f15b2206f64ff739bd64d1e28c961a6c3e999ca3bbeb6a9d941da4ba266254",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "05c98d8ae268e28c69fd46149ba5b02fb57f4564d9c2c49f5f24bfaf157ff467",
+        "size": 15908
+      }
+    },
+    {
+      "path": "data/prefab/game/change_tactics.unity3d",
+      "type": "bundle",
+      "patchedSha256": "872a261c57878b21052e79ba4ec62f598b15969cd10476ab70b74dcb42ff9eed",
+      "size": 18114,
+      "asset": "data__prefab__game__change_tactics.unity3d.wsre",
+      "required": false,
+      "group": "battle",
+      "baseSource": "apk",
+      "baseSha256": "4bbd745d6c134cc0e2d733294b4e3672cfbf6db89aa12eae3b5a8965832eeec3",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "af9190fdb9a1e38f407c312b1ce6aa9b1f1a86f4e85f38cf0d1181154238ae09",
+        "size": 18148
+      }
+    },
+    {
+      "path": "data/prefab/game/change_user_layer.unity3d",
+      "type": "bundle",
+      "patchedSha256": "0a7da8b0ee7e0030c0ee90a750ae9171de0381c59058873019aeabc529984f57",
+      "size": 9575,
+      "asset": "data__prefab__game__change_user_layer.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "bd7b5c12241de1f1a374c9bf99afc75fdf9b04c82faa1b425c9e4d00cc620758",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "f36c4be604083f4bcca9e8b6961685886b23e2c14d02e206054f3b089e1210a7",
+        "size": 9609
+      }
+    },
+    {
+      "path": "data/prefab/game/cinema_dialog.unity3d",
+      "type": "bundle",
+      "patchedSha256": "d90c3a832899be4c7e17aefba8a5e0975be6379b51577b16291f630b70efde40",
+      "size": 19934,
+      "asset": "data__prefab__game__cinema_dialog.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "files",
+      "baseSha256": "5ef09188a2dc67e0f3ccf8da52cd31bbf0d33b0495fb2de6fbfd335ef99423de",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "5fa9f1baaaa2913a1bdb31af7ff5ef9100143c8c2e8dc89a7c43aec1cd8a9abc",
+        "size": 19968
+      }
+    },
+    {
+      "path": "data/prefab/game/class_info_view.unity3d",
+      "type": "bundle",
+      "patchedSha256": "431fd5d9a94dba9bcd144d6e86e11cea2d91176b3dcaa9513ef05762fdc69132",
+      "size": 14997,
+      "asset": "data__prefab__game__class_info_view.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "e8b5d1bea16b8014e8f7d358587937e7d9ef77c18c1b900b6223748d40d388fc",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "512bdaceb0d457320394dd122cd2d7d1bae68da6b7bb36058154604c4a0d43dd",
+        "size": 15031
+      }
+    },
+    {
+      "path": "data/prefab/game/create_role.unity3d",
+      "type": "bundle",
+      "patchedSha256": "0e081c70012d8fb2c361dad47734556d4a31b03b0627ad01c4f9eb88e988039d",
+      "size": 20184,
+      "asset": "data__prefab__game__create_role.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "0cfc611e740ee21df0cffa7bed30a5a9687a3095f41bcf7374578c8f77de2e28",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "64fd3e76baddd9e408d1c74b1096d83c87361abce9b53d562d75b4e22f4da059",
+        "size": 20218
+      }
+    },
+    {
+      "path": "data/prefab/game/dock_batch_build.unity3d",
+      "type": "bundle",
+      "patchedSha256": "f5795b406d396c6ee19a2202637ee2863e124dbdb58638044f418742daa0fce5",
+      "size": 11658,
+      "asset": "data__prefab__game__dock_batch_build.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "3053aefcdc29196f6ddd757c6ed642100954c024287612b7241c67071ce3d82d",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "04f78ae879af1a59fd086426af409de2fd21af0051fd35ebfa1abd157feb99a5",
+        "size": 11692
+      }
+    },
+    {
+      "path": "data/prefab/game/dock_bet.unity3d",
+      "type": "bundle",
+      "patchedSha256": "90977a1c74760d820d24a465817607d76379fd83a99bf0e7e71e7a211c3b8441",
+      "size": 21669,
+      "asset": "data__prefab__game__dock_bet.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "abc046fdb06d204d25d52ba4915605dbebfc1f65cb7a9cc2280689ca24210fad",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "334d0bb6369316c23cac61ca5e744161d06e81a4fc2df9313609c9865cfe3e1a",
+        "size": 21703
+      }
+    },
+    {
       "path": "data/prefab/game/dorm_warehouse.unity3d",
       "type": "bundle",
-      "patchedSha256": "649cadb1ee91eb08fbdd84793fd1a4e9794a083815b9192fb6bb136c241d44a1",
-      "size": 31145,
+      "patchedSha256": "7453103f5334acce89c090208f8507835981198a1dc61d3e7e8cc63dc310f66b",
+      "size": 31157,
       "asset": "data__prefab__game__dorm_warehouse.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "files",
       "baseSha256": "ca6c3c36fb3bdacf2be671159418b385c2b6181b2e541b43c930412f670279a0",
-      "release": "ko-0.2.24",
+      "release": "ko-0.2.33",
       "enc": {
         "keyId": 1,
-        "sha256": "b3205c19b57f3a13315b05baedded24e4670149d8c7cd07b4bc9e378ec014fb0",
-        "size": 31179
+        "sha256": "e09715140774edf86345ce9d1fbd6ac0dc26281774ba34491fddbabff5c706b5",
+        "size": 31191
+      }
+    },
+    {
+      "path": "data/prefab/game/dormitory_design_list.unity3d",
+      "type": "bundle",
+      "patchedSha256": "f4dd6e7ddd16e87f46e1cc512abe3ef9b363ba63b9e3ce33ff10d4ba765aa04c",
+      "size": 21642,
+      "asset": "data__prefab__game__dormitory_design_list.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "apk",
+      "baseSha256": "70a511afc4b95e5a1c2c49f06bf8a0a3710543a57d32dbbaf68ffe3572295252",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "58047f042e3915473e03a78e3c1362c8b35166833231befd0208c697dd8eaae8",
+        "size": 21676
       }
     },
     {
@@ -212,6 +399,23 @@
       }
     },
     {
+      "path": "data/prefab/game/equip_type_layer.unity3d",
+      "type": "bundle",
+      "patchedSha256": "6a7e2b0d4118636166246d43b2d94f84e8ffa49da01ea4c412a3f6dbf3d6a5f3",
+      "size": 45820,
+      "asset": "data__prefab__game__equip_type_layer.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "1d122ea86f68da1ba99ce5c4067072484adb8482f27296f91fc3907cc3c70f83",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "e2e58c311ddac9ce08f816bcd72153fa9b72f0a73380f8b0e1c85e5f0e1b5326",
+        "size": 45854
+      }
+    },
+    {
       "path": "data/prefab/game/fifth_awardbox.unity3d",
       "type": "bundle",
       "patchedSha256": "92d57519c2beccf0313256ee6aa2ab4bb949387fe9884deb05f8a5969c868917",
@@ -229,20 +433,37 @@
       }
     },
     {
+      "path": "data/prefab/game/fifth_preview_map.unity3d",
+      "type": "bundle",
+      "patchedSha256": "3175f08561d04d668f3bd9b57838889dd31f6439d55d492b69f29eee17cd50d3",
+      "size": 16040,
+      "asset": "data__prefab__game__fifth_preview_map.unity3d.wsre",
+      "required": false,
+      "group": "event",
+      "baseSource": "apk",
+      "baseSha256": "1bc5207be8f36e9d8da717442646968bdc9097cfcc311b39bae4e3ce889143e4",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "f4a1c92c8a3bdf28ad771e16ec73052ebc86fcc1f78e2f2543c92620a4a0a80c",
+        "size": 16074
+      }
+    },
+    {
       "path": "data/prefab/game/fight_info.unity3d",
       "type": "bundle",
-      "patchedSha256": "f2bae9eaa435fa4c3a211c632e247edee9f3e3b62ec163c0d934373fa68e7fd6",
-      "size": 187371,
+      "patchedSha256": "f4c40fc3d7deb82f24b2f10eb173bba7c40f7695450a3524287ae383142c03c1",
+      "size": 187383,
       "asset": "data__prefab__game__fight_info.unity3d.wsre",
       "required": false,
       "group": "battle",
       "baseSource": "apk",
       "baseSha256": "bf84c147d3acec0877543f3ce402fa160642d713fb049f6239cdfda58157094f",
-      "release": "ko-0.2.24",
+      "release": "ko-0.2.33",
       "enc": {
         "keyId": 1,
-        "sha256": "d6a6d89e778ddd910dc68dbcb44bfd046b8cc3610959204eee63b2f09b620b18",
-        "size": 187405
+        "sha256": "e89d5084ddd15814e9c4a9819d8e7d25aa7a0a038cce44831065ea8cab33a00b",
+        "size": 187417
       }
     },
     {
@@ -263,6 +484,57 @@
       }
     },
     {
+      "path": "data/prefab/game/friendsmain.unity3d",
+      "type": "bundle",
+      "patchedSha256": "18a6c5e3da543148a0e45092a82cb697466ee3b854c51251b2ba1dfc1b434259",
+      "size": 72925,
+      "asset": "data__prefab__game__friendsmain.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "files",
+      "baseSha256": "3221f9e4ea9154fa1358a16fc0bb6cb801133a20d9ce21fc6c14c2be54e078b4",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "4936f68f84d1fcb39c492134c10581e9fcf399c1e3947cc56f65379cbe02e7fa",
+        "size": 72959
+      }
+    },
+    {
+      "path": "data/prefab/game/furniture_recycle_panel.unity3d",
+      "type": "bundle",
+      "patchedSha256": "c86c1cd39599829191a82a767d8a2c24ff9d64486211effad6e0e1b130fd93a7",
+      "size": 28610,
+      "asset": "data__prefab__game__furniture_recycle_panel.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "files",
+      "baseSha256": "64c80403472f10e51d5a98e57895caa7ee1e17c4202521e0100a542ef7e59157",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "e9beee8ca43331f69428a0d330285b6266ec58eb70fa7ad2d8beaca78ffd914f",
+        "size": 28644
+      }
+    },
+    {
+      "path": "data/prefab/game/mail_item.unity3d",
+      "type": "bundle",
+      "patchedSha256": "d35535add6cbb7d7ff001ec3b1e932eade6a66b2750b72f4c928e8657ae0c8cc",
+      "size": 9485,
+      "asset": "data__prefab__game__mail_item.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "apk",
+      "baseSha256": "8397ced737c988217c69de62628b2a29e7f75340f129852857775f6c9dedca73",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "48cb061fb6ec6fb6ad9565ff8b81fe67b0088a07776274db314c65680c27c155",
+        "size": 9519
+      }
+    },
+    {
       "path": "data/prefab/game/mall_shop.unity3d",
       "type": "bundle",
       "patchedSha256": "cc33004123b476854d2ca45f5f00583018a9fe0691c997a19190fac3891f3d46",
@@ -280,6 +552,23 @@
       }
     },
     {
+      "path": "data/prefab/game/marry.unity3d",
+      "type": "bundle",
+      "patchedSha256": "11de90db494a7900d666e84f64da20dbdfcd888d36947f0f70e90e47efed789a",
+      "size": 10042,
+      "asset": "data__prefab__game__marry.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "f60f3f7c00b95a9fb5e4fa8e017b135d3a535b48b62d024f6182207f9f028b6c",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "3a40d1875196df80c622cb73773843592dbf45f7f41c94f4c642f4681a19fd2e",
+        "size": 10076
+      }
+    },
+    {
       "path": "data/prefab/game/mix_battle_plan.unity3d",
       "type": "bundle",
       "patchedSha256": "3872a472225338273a56998a0415c1c7a149de9d2c62834b70046246266f8c0b",
@@ -294,6 +583,23 @@
         "keyId": 1,
         "sha256": "984aaf21a1345295fa8fd7753d0121146cc3202d6fe2ef21eb8e4b5ad329db90",
         "size": 13963
+      }
+    },
+    {
+      "path": "data/prefab/game/nf_main_interface.unity3d",
+      "type": "bundle",
+      "patchedSha256": "64dccf037d89b96d296205d306f0040dad417d7805121949ae62289409f3b7f2",
+      "size": 60253,
+      "asset": "data__prefab__game__nf_main_interface.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "db6bcd8edbdcb9c65eff79404a408efbabe82f60f87cf464687ca66ba7b5777c",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "6386aefc73b0e24561ea4ebe77070767721ebf7c42e556cda91ee820dfa786ae",
+        "size": 60287
       }
     },
     {
@@ -331,6 +637,40 @@
       }
     },
     {
+      "path": "data/prefab/game/ocean_cia.unity3d",
+      "type": "bundle",
+      "patchedSha256": "d9c1f599a2421b5f397310d22945c9ac99828834a527d6cf92c28a5da2e1e3c9",
+      "size": 65017,
+      "asset": "data__prefab__game__ocean_cia.unity3d.wsre",
+      "required": false,
+      "group": "event",
+      "baseSource": "files",
+      "baseSha256": "dfd4af142ab0dcc8062074ab5f416c3d9a11c063ff6e7bba1185ff34c0f31cd3",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "c8e23854eb16a57f2f76ed88107a1ad315ddc72bf905fa72070f945743fbec85",
+        "size": 65051
+      }
+    },
+    {
+      "path": "data/prefab/game/push_pve_active_store.unity3d",
+      "type": "bundle",
+      "patchedSha256": "bd72610c13360cfb15a34a78cb3e1f199212a658cafbb2a2533b29ff61570478",
+      "size": 17482,
+      "asset": "data__prefab__game__push_pve_active_store.unity3d.wsre",
+      "required": false,
+      "group": "battle",
+      "baseSource": "files",
+      "baseSha256": "4288a539b3ba876d86e5413224f130f2975e49cb730cd65396ef4ff206eed775",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "e02e6887bc5d8d73dad260f00f7c28993ed494fc31a1d183a0ca04ad5914b5ac",
+        "size": 17516
+      }
+    },
+    {
       "path": "data/prefab/game/pve_prepared.unity3d",
       "type": "bundle",
       "patchedSha256": "4d309ea225d2a9fa43a86f47c74300756781c1715b694b0a92ad4e39117727f8",
@@ -345,6 +685,23 @@
         "keyId": 1,
         "sha256": "d507b6855637c4b62aadf7f81f185fe262c733d2cee4a614f4b4d0acefa72d7c",
         "size": 108583
+      }
+    },
+    {
+      "path": "data/prefab/game/research_ship_equip.unity3d",
+      "type": "bundle",
+      "patchedSha256": "88819dd4263bf426551eec0ade1a4a8b92ad4771f4570d9df2caf20fce2ff386",
+      "size": 16839,
+      "asset": "data__prefab__game__research_ship_equip.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "files",
+      "baseSha256": "1d56738c4df221e3564edbea964d2399fd838767996376eca62355716d94a06e",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "9be8caf8df8132ced002898eb6d29b887be26957ca1e689f3128b489c94d7216",
+        "size": 16873
       }
     },
     {
@@ -399,6 +756,23 @@
       }
     },
     {
+      "path": "data/prefab/game/ship_available.unity3d",
+      "type": "bundle",
+      "patchedSha256": "8af14d69d1349ddc1a224c2490300e93e4b5de3da1bfeb59cee889b61f61fea3",
+      "size": 16618,
+      "asset": "data__prefab__game__ship_available.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "files",
+      "baseSha256": "388ecbfbf0304b16546449bb887776c437fef15bc63d30528fd7a68752491d37",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "65212113ea6a997318f9c0c819a63e320d3caf68a6580482dd7748be8fa61be0",
+        "size": 16652
+      }
+    },
+    {
       "path": "data/prefab/game/ship_clerk_prepare.unity3d",
       "type": "bundle",
       "patchedSha256": "ad499a2515d508c8c45cf37a27adfd75701821f0c84256f713ff6b6fb37211bb",
@@ -430,6 +804,40 @@
         "keyId": 1,
         "sha256": "d1473b95908f0772c778d71bab8dc4d4edc2989e52c0fe86197117dc61d37d50",
         "size": 11570
+      }
+    },
+    {
+      "path": "data/prefab/game/shop_bounced_ccb.unity3d",
+      "type": "bundle",
+      "patchedSha256": "36d4dea901c27019d6053419dce9604742341b490e1670ac0c7d4862e01c8747",
+      "size": 18612,
+      "asset": "data__prefab__game__shop_bounced_ccb.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "apk",
+      "baseSha256": "ba876074a79542a0d37327c60b9a66eae422ccb1b9a2dadf83601685711c4fc0",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "e245d854398a9d53641f8ed960d50f194429f87a1cecc2325de8a93d86c877fe",
+        "size": 18646
+      }
+    },
+    {
+      "path": "data/prefab/game/show_room_change_style.unity3d",
+      "type": "bundle",
+      "patchedSha256": "7d4061f635c77d761fdbd8ec2fab9cd5cb2aeb04a1039b882e97e55d1291eed8",
+      "size": 12434,
+      "asset": "data__prefab__game__show_room_change_style.unity3d.wsre",
+      "required": false,
+      "group": "menu",
+      "baseSource": "apk",
+      "baseSha256": "b89e1fd31fa0c758e828f161eca6e7bdc18fc9184ecfaa2820fc665c76ab721c",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "16dece5ad71b2cac1cdff3c189a84ced93b386e6399413c15977b00c222e051c",
+        "size": 12468
       }
     },
     {
@@ -549,6 +957,57 @@
         "keyId": 1,
         "sha256": "82cefce0da6591ac041abea0e32f6000779e07fda4c76b13ecf1a7516980e5dc",
         "size": 46931
+      }
+    },
+    {
+      "path": "data/prefab/game/sort_layer.unity3d",
+      "type": "bundle",
+      "patchedSha256": "e467dfdbf35230d3487b906ab2f439ce448645aa41be70dc90c70573065d5e87",
+      "size": 16733,
+      "asset": "data__prefab__game__sort_layer.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "apk",
+      "baseSha256": "811c3410bcd5ab1cdd2f902161fb85deb5cc570dc1cafd3d5435f6e75b8f476f",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "977bb84d498374dcd3935d04d536860be6e996f6b9f748b5b3eed2f0343349a7",
+        "size": 16767
+      }
+    },
+    {
+      "path": "data/prefab/game/sp_sign.unity3d",
+      "type": "bundle",
+      "patchedSha256": "d5d2da0311dc1f6a778e81b0e47d5ccdf3b4dbfd4c543ae02e22da066dd341b7",
+      "size": 14801,
+      "asset": "data__prefab__game__sp_sign.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "files",
+      "baseSha256": "318a6eeaea67420af96d46ca107dd0da953d489a7c749c517a6c2170d08434b9",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "028df9b3ccc5ab28f3161c2756af62813f2290d2407ca7b3617146ecbbba081d",
+        "size": 14835
+      }
+    },
+    {
+      "path": "data/prefab/game/strike_main.unity3d",
+      "type": "bundle",
+      "patchedSha256": "b230ac4529cdc7a27da970d2894b07b35a2fd442e4f91305d882511bd32ae2fd",
+      "size": 34107,
+      "asset": "data__prefab__game__strike_main.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "files",
+      "baseSha256": "63de6be296a4bdf0ffb984f5215a4181606325aa9c5d9f4d64338c5e1d8f263f",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "be592e50d95ea0c4d9990f8205ec17022dd9dc8f2d30f865229855f55cef8457",
+        "size": 34141
       }
     },
     {
@@ -1081,18 +1540,18 @@
     {
       "path": "data_cn/prefab_cn/game/abyss_dock_team.unity3d",
       "type": "bundle",
-      "patchedSha256": "bca7e0ddff34fa62e2bfbaa65cd1476e7f5ca649852abd3c7d7ef53eee00a376",
-      "size": 71701,
+      "patchedSha256": "3d17c601c0e470cd33b33f967e9732b3c364b59a0bcaf512c6048bdc89e868bb",
+      "size": 71740,
       "asset": "data_cn__prefab_cn__game__abyss_dock_team.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "apk",
       "baseSha256": "4fa5f0726e46f85fe0afbd650bcf2a47e171719c128be710e518f88d694addac",
-      "release": "ko-0.1.3",
+      "release": "ko-0.2.33",
       "enc": {
         "keyId": 1,
-        "sha256": "0ec2330c27e690b77b4536a8d9cfea6ad92b72128514a6b9864f4b7d2c3751b1",
-        "size": 71735
+        "sha256": "e63e578c653d87594016849439cae405f4be9cd9145e2a67481185ccd4ece340",
+        "size": 71774
       }
     },
     {
@@ -1113,20 +1572,37 @@
       }
     },
     {
+      "path": "data_cn/prefab_cn/game/climb_tower.unity3d",
+      "type": "bundle",
+      "patchedSha256": "38bcb95a6b862f1d605c02e41312b718a258f99b68d5871e7ad08e44c63d5036",
+      "size": 21782,
+      "asset": "data_cn__prefab_cn__game__climb_tower.unity3d.wsre",
+      "required": false,
+      "group": "event",
+      "baseSource": "apk",
+      "baseSha256": "a8407adb94feca276b836199a845564862a060d395cd3e92239a4fe98c5cfd32",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "15c990bcd1329de4b88e258f918daea90977dc6fac0be18ea9d74731f1e0a953",
+        "size": 21816
+      }
+    },
+    {
       "path": "data_cn/prefab_cn/game/remake.unity3d",
       "type": "bundle",
-      "patchedSha256": "530818b9082861123025dc05c880ca8d9835ed44386953dffa32c60f4890bbc4",
-      "size": 65477,
+      "patchedSha256": "8b44267ba33f258ee12c91359a3623e835ceb66e1605ffc8fe8252b488bafaac",
+      "size": 65485,
       "asset": "data_cn__prefab_cn__game__remake.unity3d.wsre",
       "required": false,
       "group": "menu",
       "baseSource": "apk",
       "baseSha256": "296a97dc1d182ae1447e8dc4b237745312df15aa900e4b955b0a915e9b8db2ae",
-      "release": "ko-0.2.24",
+      "release": "ko-0.2.33",
       "enc": {
         "keyId": 1,
-        "sha256": "c66f6ac5436a07cad90505045a17353bac60001a027d0f7f265a215bdb736ef3",
-        "size": 65511
+        "sha256": "1ff8626b84dd2400ba1059f491e50e59f625c224695468c85265fe5c96cbb4b8",
+        "size": 65519
       }
     },
     {
@@ -1195,6 +1671,40 @@
         "keyId": 1,
         "sha256": "4bda573f827ec2f30ac36cd10ee58b87308370704236ac6a6b579b22462c18c2",
         "size": 22593
+      }
+    },
+    {
+      "path": "data_cn/prefab_cn/game/six_year_main_interface.unity3d",
+      "type": "bundle",
+      "patchedSha256": "6a639279a8608be7a66d4a6b383f7859d7ea366221ad45d43afcd04e3d727ec1",
+      "size": 77299,
+      "asset": "data_cn__prefab_cn__game__six_year_main_interface.unity3d.wsre",
+      "required": false,
+      "group": "event",
+      "baseSource": "apk",
+      "baseSha256": "763e6e66717e7380d0a2d83de8e6cc8ff375284cabc4b6290f8792947673cc3e",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "ef49cca9601eb7586ff838ed3b3d8305ce466490835ee5ddea1e227e4ac3fc9d",
+        "size": 77333
+      }
+    },
+    {
+      "path": "data_cn/prefab_cn/game/tactical_machine.unity3d",
+      "type": "bundle",
+      "patchedSha256": "ca7c603263f9d4578c1c21bd53f66c37a408c5f34e0341fd49a1ac98b223371e",
+      "size": 24290,
+      "asset": "data_cn__prefab_cn__game__tactical_machine.unity3d.wsre",
+      "required": false,
+      "group": "common",
+      "baseSource": "files",
+      "baseSha256": "9abfae750aadb1d6d0c139ab23e99921c1b67cf506aacf63bffd266a985cd216",
+      "release": "ko-0.2.33",
+      "enc": {
+        "keyId": 1,
+        "sha256": "b56219b6904aa858a1f7f76acfbcd0205f03cea6a6ac2c3a74c0ba94af2e7306",
+        "size": 24324
       }
     },
     {
@@ -1625,18 +2135,18 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "43808d9f896717935b2119ea1451401fd1fe5f4012867423c2bbfb71b98979ba",
-      "size": 15909106,
+      "patchedSha256": "604a49b41c9d2af337b40b88d44ada7a7278e5bd88ce10431648014edd76aced",
+      "size": 15908956,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
-      "release": "ko-0.2.32",
+      "release": "ko-0.2.33",
       "enc": {
         "keyId": 1,
-        "sha256": "76f382f6b9a57f9b1348eeddb2900d3499e0a08b3fdd376f1edeef20eaacb1b4",
-        "size": 15909380
+        "sha256": "538f3ee7dd8cb325674f9ed5de19b253dc7f6472f3dcbed6aed3312826af29ba",
+        "size": 15909230
       },
       "packs": [
         {
@@ -1644,25 +2154,25 @@
           "base": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
           "entries": 46,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "ko-0.2.32",
-          "size": 788231,
+          "release": "ko-0.2.33",
+          "size": 788222,
           "enc": {
             "keyId": 1,
-            "sha256": "b2f4de5eb84e0f25f2a8ba4d3ef568b5185b330eaa9b2c7827d5dc382fb45704",
-            "size": 788265
+            "sha256": "77d371b3f80fbd81d586ff0b911e16ec48dc03ab8dc3983461b9610fe17df1cd",
+            "size": 788256
           }
         },
         {
           "kind": "hotfix",
-          "base": "da0dee052b1c98489778040fa0691a17efd61e1dd2afc4236ed19e5c901e04da",
-          "entries": 2,
-          "asset": "script.script.from-0.2.31.pack.zip.wsre",
-          "release": "ko-0.2.32",
-          "size": 147498,
+          "base": "43808d9f896717935b2119ea1451401fd1fe5f4012867423c2bbfb71b98979ba",
+          "entries": 1,
+          "asset": "script.script.from-0.2.32.pack.zip.wsre",
+          "release": "ko-0.2.33",
+          "size": 139108,
           "enc": {
             "keyId": 1,
-            "sha256": "b06301b1b01ce9ff415a67f555ff64b7739a823380a19ace33a942e71f89d663",
-            "size": 147532
+            "sha256": "e5d6f108197619d494771efcd987765cfdaf3a54da2dc62615a058f8f7929fe4",
+            "size": 139142
           }
         }
       ]
@@ -1913,6 +2423,11 @@
       "sha256": "6b050c6aa52c68f46edb2f79ac30641729f764beabbf0149ac3de6594f0ea169",
       "size": 257513,
       "path": "data_cn/effect_cn/lock_the_enemy.unity3d"
+    },
+    {
+      "sha256": "bca7e0ddff34fa62e2bfbaa65cd1476e7f5ca649852abd3c7d7ef53eee00a376",
+      "size": 71701,
+      "path": "data_cn/prefab_cn/game/abyss_dock_team.unity3d"
     },
     {
       "sha256": "dadec77bee81bd5e01def8597c75fc4360a1b6a0df84247134e349559f0e7556",
@@ -2338,9 +2853,39 @@
       "sha256": "da0dee052b1c98489778040fa0691a17efd61e1dd2afc4236ed19e5c901e04da",
       "size": 15909070,
       "path": "script.script"
+    },
+    {
+      "sha256": "649cadb1ee91eb08fbdd84793fd1a4e9794a083815b9192fb6bb136c241d44a1",
+      "size": 31145,
+      "path": "data/prefab/game/dorm_warehouse.unity3d"
+    },
+    {
+      "sha256": "f2bae9eaa435fa4c3a211c632e247edee9f3e3b62ec163c0d934373fa68e7fd6",
+      "size": 187371,
+      "path": "data/prefab/game/fight_info.unity3d"
+    },
+    {
+      "sha256": "530818b9082861123025dc05c880ca8d9835ed44386953dffa32c60f4890bbc4",
+      "size": 65477,
+      "path": "data_cn/prefab_cn/game/remake.unity3d"
+    },
+    {
+      "sha256": "43808d9f896717935b2119ea1451401fd1fe5f4012867423c2bbfb71b98979ba",
+      "size": 15909106,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "0.2.33",
+      "date": "2026-12-25",
+      "items": [
+        {
+          "src": "t",
+          "text": "이벤트 스테이지 선택 창 등 여러 화면에서 글 끝이 잘리던 문제를 고침"
+        }
+      ]
+    },
     {
       "version": "0.2.32",
       "date": "2026-12-25",
@@ -2444,24 +2989,6 @@
         {
           "src": "t",
           "text": "대사·도감·장비 설명 등에서 함종과 함선 이름의 순서가 뒤바뀐 표현을 바로잡음(오하이오 전함 → 전함 오하이오, 래, 랭글리 항모예요 → 항, 항모 랭글리예요 등)"
-        }
-      ]
-    },
-    {
-      "version": "0.2.19",
-      "date": "2026-11-20",
-      "items": [
-        {
-          "src": "t",
-          "text": "게임 0.0.644.1 대응: 바뀐 화면 문구(6주년 자원 교환 안내, 알 수 없는 오류 안내)와 새 화면 문구(의상 상점 탭·보유 의상 숨기기, 드롭 구분 표시 등)·새 가구 이름 번역 반영"
-        },
-        {
-          "src": "t",
-          "text": "메릴랜드 도감 설명의 오타(항공모항 → 항공모함)를 고침"
-        },
-        {
-          "src": "g",
-          "text": "게임 0.0.644.1 대응: 가구 창고 화면 묶음을 새 판 기준으로 다시 만듦(제목·안내문 겹침 조정 유지)"
         }
       ]
     }
