@@ -23,5 +23,6 @@
       "version": "0.1.25"
     }
   ],
-  "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.21"
+  "appUrl": "https://github.com/Serinz/wsgr-GlobalR-patch/releases/tag/app-0.13.21",
+  "assetRepo": "Serinz/wsgr-GlobalR-data"
 }
