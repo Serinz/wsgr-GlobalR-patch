@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "652.1_kr1",
-  "built": "2026-12-26T12:45:18+09:00",
-  "release": "652.1_kr1",
+  "version": "652.1_kr2",
+  "built": "2026-12-26T13:00:57+09:00",
+  "release": "652.1_kr2",
   "target": {
     "versions": [
       {
@@ -16,17 +16,17 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "2d3c0729c1b817045b16f3520763977366e41fbb55e63fe9c8c1834b6eaba298",
+      "patchedSha256": "0d70e7aaf157b2a416b4f1f250af7f62efc26a70f47d735a9a3c60de2f7fd761",
       "size": 130929115,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
-      "release": "ko-0.2.34",
+      "release": "652.1_kr2",
       "enc": {
         "keyId": 1,
-        "sha256": "65a18da6fda281f4ca4b5251708a778b6baebcaa07775b1d481706472e21cf66",
+        "sha256": "5e3d70abfd1c7d9af87174b41f40cf769e182cff56e5fce02612cd53855bee90",
         "size": 130931133
       },
       "packs": [
@@ -35,25 +35,25 @@
           "base": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
           "entries": 129,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "ko-0.2.34",
-          "size": 8026896,
+          "release": "652.1_kr2",
+          "size": 8026800,
           "enc": {
             "keyId": 1,
-            "sha256": "a72d7d6d2eacce339bf34d2b14bcb727b665a642384530eac8db589412f18904",
-            "size": 8027042
+            "sha256": "64478e52f2fb484789f1cdde1ddf34272251f7576e924bb197d71823698f1fa0",
+            "size": 8026946
           }
         },
         {
           "kind": "hotfix",
-          "base": "69374d80827d4f36003558b6b4df7834e7ad2261704dd32fb244cd40cf64ebdb",
-          "entries": 3,
-          "asset": "config.conf.from-0.2.33.pack.zip.wsre",
-          "release": "ko-0.2.34",
-          "size": 4242102,
+          "base": "2d3c0729c1b817045b16f3520763977366e41fbb55e63fe9c8c1834b6eaba298",
+          "entries": 4,
+          "asset": "config.conf.from-652.1_kr1.pack.zip.wsre",
+          "release": "652.1_kr2",
+          "size": 4398733,
           "enc": {
             "keyId": 1,
-            "sha256": "febdda4a7550920ba2ff64f6768486e3b80b8bd7040aab377f90992cbf205d2b",
-            "size": 4242200
+            "sha256": "3cb1fc84c99e5a69b2847a023056adc64a22ef5a1cbca137a88f90c3d4d77b7f",
+            "size": 4398831
           }
         }
       ]
@@ -2135,17 +2135,17 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "604a49b41c9d2af337b40b88d44ada7a7278e5bd88ce10431648014edd76aced",
+      "patchedSha256": "68847a86f267463c988083c500e4808e314f8b053f9ea27389924ec2587b1a22",
       "size": 15908956,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
-      "release": "ko-0.2.33",
+      "release": "652.1_kr2",
       "enc": {
         "keyId": 1,
-        "sha256": "538f3ee7dd8cb325674f9ed5de19b253dc7f6472f3dcbed6aed3312826af29ba",
+        "sha256": "18d4967989958eca2150a0cbe3de4e5d94175509efd33c39c06f42d766599761",
         "size": 15909230
       },
       "packs": [
@@ -2154,25 +2154,25 @@
           "base": "04aa5d01559a320c514f5e173bc614d04bc80c9d6eac02ed7485caa9f0838ad0",
           "entries": 46,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "ko-0.2.33",
-          "size": 788222,
+          "release": "652.1_kr2",
+          "size": 788219,
           "enc": {
             "keyId": 1,
-            "sha256": "77d371b3f80fbd81d586ff0b911e16ec48dc03ab8dc3983461b9610fe17df1cd",
-            "size": 788256
+            "sha256": "225fc8aa44de67c0bdcf83c74825a82a11dde67441ffc55edea903478915ef65",
+            "size": 788253
           }
         },
         {
           "kind": "hotfix",
-          "base": "43808d9f896717935b2119ea1451401fd1fe5f4012867423c2bbfb71b98979ba",
+          "base": "604a49b41c9d2af337b40b88d44ada7a7278e5bd88ce10431648014edd76aced",
           "entries": 1,
-          "asset": "script.script.from-0.2.32.pack.zip.wsre",
-          "release": "ko-0.2.33",
-          "size": 139108,
+          "asset": "script.script.from-652.1_kr1.pack.zip.wsre",
+          "release": "652.1_kr2",
+          "size": 139104,
           "enc": {
             "keyId": 1,
-            "sha256": "e5d6f108197619d494771efcd987765cfdaf3a54da2dc62615a058f8f7929fe4",
-            "size": 139142
+            "sha256": "7148f81a828e07723dd932a5230cb28eaef26332e3aacaa93e95ec85b1290ee6",
+            "size": 139138
           }
         }
       ]
@@ -2878,9 +2878,29 @@
       "sha256": "69374d80827d4f36003558b6b4df7834e7ad2261704dd32fb244cd40cf64ebdb",
       "size": 130929073,
       "path": "config.conf"
+    },
+    {
+      "sha256": "2d3c0729c1b817045b16f3520763977366e41fbb55e63fe9c8c1834b6eaba298",
+      "size": 130929115,
+      "path": "config.conf"
+    },
+    {
+      "sha256": "604a49b41c9d2af337b40b88d44ada7a7278e5bd88ce10431648014edd76aced",
+      "size": 15908956,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "652.1_kr2",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "src": "t",
+          "text": "일본 구축함의 함급 표기를 도감과 대사에서 하나로 맞춤"
+        }
+      ]
+    },
     {
       "version": "652.1_kr1",
       "date": "2026-12-26",
@@ -2968,20 +2988,6 @@
         {
           "src": "t",
           "text": "함선 도감 표기 수정"
-        }
-      ]
-    },
-    {
-      "version": "0.2.25",
-      "date": "2026-11-28",
-      "items": [
-        {
-          "src": "t",
-          "text": "게임 0.0.650.2 이후 다시 중문으로 보이던 화면 문구(도감 표시 버튼·필터·함종 약어·잠긴 칸 등)를 바로잡고, 도감 보유 필터를 획득함/미획득/미보유로, 국적 필터 '전부'를 '전체'로 맞춤"
-        },
-        {
-          "src": "g",
-          "text": "코럴 시 스킬 '불멸의 전사' 발동 그림 글자를 번역함"
         }
       ]
     }
