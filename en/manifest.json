@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "en",
-  "version": "0.1.25",
-  "built": "2026-12-25T10:17:41+09:00",
-  "release": "en-0.1.25",
+  "version": "652.1_en1",
+  "built": "2026-12-26T12:49:03+09:00",
+  "release": "652.1_en1",
   "target": {
     "versions": [
       {
@@ -5235,6 +5235,16 @@
     }
   ],
   "changes": [
+    {
+      "version": "652.1_en1",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "src": "t",
+          "text": "Renamed the patch to match the game version (same content as 0.1.25)"
+        }
+      ]
+    },
     {
       "version": "0.1.25",
       "date": "2026-12-25",
