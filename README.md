@@ -77,7 +77,11 @@
 
 ## English
 
-A free, unofficial, non-commercial fan translation patch that lets you play the mainland China version of Warship Girls R in English or Korean. The English translation has not been fully reviewed yet.
+A free, unofficial, non-commercial fan translation patch that lets you play the mainland China version of Warship Girls R in English or Korean.
+
+> **Please note that the English translation has not been reviewed yet, so expect mistakes and awkward lines.**
+
+We are also looking for English translation materials from the former Thai server and the former global server. If you have any, please let us know.
 
 **What is translated**
 - Ship lines and archive entries
@@ -85,7 +89,7 @@ A free, unofficial, non-commercial fan translation patch that lets you play the 
 - Menus and notices
 - Text inside images (building names, skill cut-ins, cooking, expedition and battle results, and more)
 
-Voices are not changed. Some text may still be in Chinese or read awkwardly.
+Voices are not changed. Some text may still be in Chinese.
 
 **You need**
 - A phone running Android 11 or later, or an Android emulator on PC (iPhone and iPad are not supported)
