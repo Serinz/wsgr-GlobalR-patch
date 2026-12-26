@@ -3,6 +3,7 @@
 전함소녀 R 중국 서버를 다국어(현재 한국어/영어)로 플레이할 수 있는 비공식 팬 번역 패치입니다.
 
 **[앱 받기](https://github.com/Serinz/wsgr-GlobalR-patch/releases/latest)**  
+**[설치 튜토리얼](https://serinz.github.io/wsgr-GlobalR-guide/tutorial.html)**  
 **[WSGirlobalR 도감](https://serinz.github.io/wsgr-GlobalR-guide/)**  
 [English](#english)
 
@@ -31,7 +32,7 @@
 
 ## 설치 방법
 1. [최신 릴리스](https://github.com/Serinz/wsgr-GlobalR-patch/releases/latest)에서 WSGirlobalR 앱(`wsgrGlobalR`로 시작하는 apk 파일)을 받아 설치합니다.
-2. Shizuku를 설치하고 시작합니다. 켜는 방법은 앱의 도움말 탭 → **튜토리얼 보기**에 휴대전화 편과 앱플레이어 편(LD플레이어 14 기준)이 있습니다. 휴대전화에서는 무선 디버깅을 씁니다.
+2. Shizuku를 설치하고 시작합니다. 켜는 방법은 [설치 튜토리얼](https://serinz.github.io/wsgr-GlobalR-guide/tutorial.html)에 휴대전화 편과 앱플레이어 편(LD플레이어 14 기준)이 있습니다. 앱의 도움말 탭 → **튜토리얼 보기**에서도 볼 수 있습니다. 휴대전화에서는 무선 디버깅을 씁니다.
    ※ 보안을 위해 카페 같은 공용 Wi-Fi에서는 켜지 말 것을 권합니다.
 3. 앱의 설정 탭에서 **Shizuku 권한 요청**을 누르고 허용합니다.
 4. 패치 탭에서 '한국어'를 고르고 **적용**을 누릅니다. 원본은 자동으로 백업됩니다. (영어로 하시려면 English를 고르시면 됩니다.)
@@ -88,6 +89,7 @@
 An unofficial fan translation patch that lets you play the mainland China server of Warship Girls R in other languages (currently Korean and English).
 
 **[Get the app](https://github.com/Serinz/wsgr-GlobalR-patch/releases/latest)**  
+**[Installation tutorial](https://serinz.github.io/wsgr-GlobalR-guide/en/tutorial.html)**  
 **[WSGirlobalR guide](https://serinz.github.io/wsgr-GlobalR-guide/en/)**
 
 > **The English translation has not been reviewed yet, so expect mistakes and awkward lines.**
@@ -119,7 +121,7 @@ Phones do not need root. On an emulator, turn on root access in its settings.
 
 ### How to install
 1. Download the WSGirlobalR app (the apk file starting with `wsgrGlobalR`) from the [latest release](https://github.com/Serinz/wsgr-GlobalR-patch/releases/latest) and install it.
-2. Install and start Shizuku. In the app, Help → **Open the tutorial** shows how, for phones and for emulators (based on LDPlayer 14). Phones use wireless debugging.  
+2. Install and start Shizuku. The [installation tutorial](https://serinz.github.io/wsgr-GlobalR-guide/en/tutorial.html) shows how, for phones and for emulators (based on LDPlayer 14). It is also in the app under Help → **Open the tutorial**. Phones use wireless debugging.  
    \* For your security, avoid turning it on over public Wi-Fi such as in a café.
 3. In the app's Settings tab, tap **Request permission** and allow it.  
    \* If the app still says Shizuku is not running after you start it, go to the home screen and come back to the app.
