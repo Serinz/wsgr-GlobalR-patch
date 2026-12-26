@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "0.2.33",
-  "built": "2026-12-25T21:37:05+09:00",
-  "release": "ko-0.2.33",
+  "version": "0.2.34",
+  "built": "2026-12-26T09:09:08+09:00",
+  "release": "ko-0.2.34",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "69374d80827d4f36003558b6b4df7834e7ad2261704dd32fb244cd40cf64ebdb",
-      "size": 130929073,
+      "patchedSha256": "2d3c0729c1b817045b16f3520763977366e41fbb55e63fe9c8c1834b6eaba298",
+      "size": 130929115,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
-      "release": "ko-0.2.32",
+      "release": "ko-0.2.34",
       "enc": {
         "keyId": 1,
-        "sha256": "e54349db8e44422e8bdfb2d3dd4db41f7afda62eb221cf6265664bd54b2c4a6e",
-        "size": 130931091
+        "sha256": "65a18da6fda281f4ca4b5251708a778b6baebcaa07775b1d481706472e21cf66",
+        "size": 130931133
       },
       "packs": [
         {
@@ -35,25 +35,25 @@
           "base": "3436223abfbf6a0c27952582f25c393f0d5166b7802dd8f00cc73d40866e0a29",
           "entries": 129,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "ko-0.2.32",
-          "size": 8026873,
+          "release": "ko-0.2.34",
+          "size": 8026896,
           "enc": {
             "keyId": 1,
-            "sha256": "148756278b1cbf0ccace16f980579694f0c70f4c2b623ebe900d7e7842e1a71c",
-            "size": 8027019
+            "sha256": "a72d7d6d2eacce339bf34d2b14bcb727b665a642384530eac8db589412f18904",
+            "size": 8027042
           }
         },
         {
           "kind": "hotfix",
-          "base": "1710f7f8755f073fbe6475932ec2133df01f2bc9cab7b7c09b9ce2c892e149fb",
-          "entries": 105,
-          "asset": "config.conf.from-0.2.31.pack.zip.wsre",
-          "release": "ko-0.2.32",
-          "size": 7632626,
+          "base": "69374d80827d4f36003558b6b4df7834e7ad2261704dd32fb244cd40cf64ebdb",
+          "entries": 3,
+          "asset": "config.conf.from-0.2.33.pack.zip.wsre",
+          "release": "ko-0.2.34",
+          "size": 4242102,
           "enc": {
             "keyId": 1,
-            "sha256": "1cd558841af45b272760b95547a3fba21aba0895af34afca874da326bcb5954d",
-            "size": 7632772
+            "sha256": "febdda4a7550920ba2ff64f6768486e3b80b8bd7040aab377f90992cbf205d2b",
+            "size": 4242200
           }
         }
       ]
@@ -2873,9 +2873,24 @@
       "sha256": "43808d9f896717935b2119ea1451401fd1fe5f4012867423c2bbfb71b98979ba",
       "size": 15909106,
       "path": "script.script"
+    },
+    {
+      "sha256": "69374d80827d4f36003558b6b4df7834e7ad2261704dd32fb244cd40cf64ebdb",
+      "size": 130929073,
+      "path": "config.conf"
     }
   ],
   "changes": [
+    {
+      "version": "0.2.34",
+      "date": "2026-12-26",
+      "items": [
+        {
+          "src": "t",
+          "text": "함선 대사 일부의 오역과 말투를 고침"
+        }
+      ]
+    },
     {
       "version": "0.2.33",
       "date": "2026-12-25",
@@ -2979,16 +2994,6 @@
         {
           "src": "g",
           "text": "게임 0.0.650.2(APK 5.6.1) 대응: 게임이 바꾼 화면 묶음 23개를 새 판 기준으로 다시 만들고, 새로 생긴 화면 글자(수리 일괄, 의상 상점 탭, 공방 탭 등)를 번역함"
-        }
-      ]
-    },
-    {
-      "version": "0.2.21",
-      "date": "2026-11-27",
-      "items": [
-        {
-          "src": "t",
-          "text": "대사·도감·장비 설명 등에서 함종과 함선 이름의 순서가 뒤바뀐 표현을 바로잡음(오하이오 전함 → 전함 오하이오, 래, 랭글리 항모예요 → 항, 항모 랭글리예요 등)"
         }
       ]
     }
