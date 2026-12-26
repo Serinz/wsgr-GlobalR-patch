@@ -81,7 +81,7 @@ A free, unofficial, non-commercial fan translation patch that lets you play the 
 
 > **Please note that the English translation has not been reviewed yet, so expect mistakes and awkward lines.**
 
-We are also looking for English translation materials from the former Thai server and the former global server. If you have any, please let us know.
+We are also looking for translation materials from two closed servers: Thai text from the former Thai server and English text from the former global server. If you have any, please let us know.
 
 **What is translated**
 - Ship lines and archive entries
