@@ -54,7 +54,7 @@
 새 버전이 나오면 앱을 켤 때 알려 드리며, 앱 안에서 바로 업데이트할 수 있습니다. 직접 확인하려면 설정 탭 → 앱 정보 → **앱 업데이트 확인**을 누르세요. (0.13.21 이하는 위의 최신 릴리스에서 한 번 직접 받아 주세요.)
 
 ## WSGirlobalR 도감
-설치 없이 웹 브라우저에서 바로 볼 수 있습니다. [한국어](https://serinz.github.io/wsgr-GlobalR-guide/) [영어](https://serinz.github.io/wsgr-GlobalR-guide/en/)
+설치 없이 웹 브라우저에서 바로 볼 수 있습니다. [한국어](https://serinz.github.io/wsgr-GlobalR-guide/) [영어](https://serinz.github.io/wsgr-GlobalR-guide/en/) [일본어](https://serinz.github.io/wsgr-GlobalR-guide/ja/) [러시아어](https://serinz.github.io/wsgr-GlobalR-guide/ru/)
 
 - 해역: 적 편성, 갈림길 조건, 드롭 함선, 추천 조합
 - 함선과 장비: 능력치와 스킬, 개조함과 심해함 (구매 의상과 대파 이미지는 수록하지 않음)
@@ -144,7 +144,7 @@ After an update, play in the original Chinese until a patch for the new version 
 The app tells you when a new version is out, and you can update it right there. To check by hand, go to Settings → About → **Check for app update**. (From 0.13.21 or older, download the latest release above once.)
 
 ### WSGirlobalR guide
-Opens right in your web browser, with nothing to install. [English](https://serinz.github.io/wsgr-GlobalR-guide/en/) [Korean](https://serinz.github.io/wsgr-GlobalR-guide/)
+Opens right in your web browser, with nothing to install. [English](https://serinz.github.io/wsgr-GlobalR-guide/en/) [Korean](https://serinz.github.io/wsgr-GlobalR-guide/) [Japanese](https://serinz.github.io/wsgr-GlobalR-guide/ja/) [Russian](https://serinz.github.io/wsgr-GlobalR-guide/ru/)
 
 - Maps: enemy fleets, branching rules, ship drops, recommended fleets
 - Ships and equipment: stats and skills, including remodels and abyssal ships (purchased outfits and heavy damage art are not included)
