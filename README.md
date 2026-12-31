@@ -112,7 +112,7 @@ Some text may still be in Chinese and some lines may read awkwardly. We keep rec
 
 ### What you need
 - A phone running Android 11 or later, or an Android emulator on PC
-- The mainland China version of Warship Girls R, 0.0.652.1 (opened once so that all game data is downloaded)
+- The mainland China version of Warship Girls R, 0.0.656.1 (opened once so that all game data is downloaded)
 - The [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) app (free on the Play Store)
 - Wi-Fi you trust, such as at home (needed to start Shizuku on a phone)
 
