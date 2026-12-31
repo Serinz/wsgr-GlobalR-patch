@@ -23,7 +23,7 @@
 
 ## 필요한 것
 - 안드로이드 11 이상의 휴대전화 또는 PC 안드로이드 에뮬레이터
-- 중국 본토판 전함소녀 R 0.0.652.1 (게임을 한 번 켜서 데이터를 모두 받아 둔 상태)
+- 중국 본토판 전함소녀 R 0.0.656.1 (게임을 한 번 켜서 데이터를 모두 받아 둔 상태)
 - [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) 앱 (Play 스토어에서 무료)
 - 집처럼 믿을 수 있는 Wi-Fi (휴대전화에서 Shizuku를 켤 때 필요합니다)
 
