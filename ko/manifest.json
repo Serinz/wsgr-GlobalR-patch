@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "656.1_kr1",
-  "built": "2026-12-31T17:05:34+09:00",
-  "release": "656.1_kr1",
+  "version": "656.1_kr2",
+  "built": "2026-12-31T18:11:40+09:00",
+  "release": "656.1_kr2",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "592ef0ad2223fa3433c8b4ed29ae81b4260e6e98a2e8d9335923d6bec7f99548",
-      "size": 88150932,
+      "patchedSha256": "2eba586da937f059de16d3fa2caa77021054b6b4c7f68fc9cd8690f1968ebef9",
+      "size": 88150483,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
-      "release": "656.1_kr1",
+      "release": "656.1_kr2",
       "enc": {
         "keyId": 1,
-        "sha256": "39e1d9dcfeee3e9b7f679f6742aaae87ebb6de6976db1f5b4dd7fb3abc2dcc4a",
-        "size": 88152310
+        "sha256": "ccb5d5692baeb8fdbbe7bd92c0d3e2d310c77c74b7a1ee3a806e4bb594831fc3",
+        "size": 88151861
       },
       "packs": [
         {
@@ -35,12 +35,25 @@
           "base": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
           "entries": 122,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "656.1_kr1",
-          "size": 7844537,
+          "release": "656.1_kr2",
+          "size": 7844476,
           "enc": {
             "keyId": 1,
-            "sha256": "848e035cf4a24ef870e023934b9f010cbb84fd5de0d86ca5f9df4f3fbcdccbd3",
-            "size": 7844683
+            "sha256": "052e54fd37587dddaf987cbbd9c897bd58159892f787d1b0a7cb37846c7b9993",
+            "size": 7844622
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "592ef0ad2223fa3433c8b4ed29ae81b4260e6e98a2e8d9335923d6bec7f99548",
+          "entries": 1,
+          "asset": "config.conf.from-656.1_kr1.pack.zip.wsre",
+          "release": "656.1_kr2",
+          "size": 4173,
+          "enc": {
+            "keyId": 1,
+            "sha256": "46387aaa3e95c4e4e7c8c0252d8efc38d0cb939d2fa1de124b0f2682904d6e3f",
+            "size": 4207
           }
         }
       ]
@@ -626,35 +639,35 @@
     {
       "path": "data/prefab/game/ninth_cia.unity3d",
       "type": "bundle",
-      "patchedSha256": "34baad9132aee676ab68e2e693515ce58b61f66ecd83420ddbef79b008894969",
+      "patchedSha256": "e0b52032703dd24ecafa675e724b3ab5b818231d589b05081f4a266f52c76417",
       "size": 76979,
       "asset": "data__prefab__game__ninth_cia.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "files",
       "baseSha256": "11a947181df2d35ddaf4dec96dc9113701d34a514e693b84b41c03ab186a71ef",
-      "release": "ko-0.2.24",
+      "release": "656.1_kr2",
       "enc": {
         "keyId": 1,
-        "sha256": "7888e63a440b58bb03149af92a1e94ba33085088fc39e4894daa0b3950558160",
+        "sha256": "afbf88d512d78c4e1603e04d7c9ed9b3f1136612c7417810731927ac3886421f",
         "size": 77013
       }
     },
     {
       "path": "data/prefab/game/ocean_cia.unity3d",
       "type": "bundle",
-      "patchedSha256": "d9c1f599a2421b5f397310d22945c9ac99828834a527d6cf92c28a5da2e1e3c9",
-      "size": 65017,
+      "patchedSha256": "d6216112e2029c89029c3293d90075e41c8dd42a17f460112543cd22710d90df",
+      "size": 65019,
       "asset": "data__prefab__game__ocean_cia.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "files",
       "baseSha256": "dfd4af142ab0dcc8062074ab5f416c3d9a11c063ff6e7bba1185ff34c0f31cd3",
-      "release": "ko-0.2.33",
+      "release": "656.1_kr2",
       "enc": {
         "keyId": 1,
-        "sha256": "c8e23854eb16a57f2f76ed88107a1ad315ddc72bf905fa72070f945743fbec85",
-        "size": 65051
+        "sha256": "f4926ebd40cdddbd69e1f6b6e1cd190875f773a2718e9dd15b00b90ba7950fc1",
+        "size": 65053
       }
     },
     {
@@ -728,18 +741,18 @@
     {
       "path": "data/prefab/game/score_cia.unity3d",
       "type": "bundle",
-      "patchedSha256": "5da56d8debf34ca23464c79a101ddc5b30daa39582db485edf2cb06b1613b597",
-      "size": 81809,
+      "patchedSha256": "0da86d0c57730b79e420df1c5e003a0c2d6deeb3a5468fdf3d161a1a5d6afbb4",
+      "size": 81792,
       "asset": "data__prefab__game__score_cia.unity3d.wsre",
       "required": false,
       "group": "event",
       "baseSource": "files",
       "baseSha256": "256449005a483619e3fef61b64d6fc2d2b927b06a83634e09cb6017cc7bfe788",
-      "release": "ko-0.2.30",
+      "release": "656.1_kr2",
       "enc": {
         "keyId": 1,
-        "sha256": "48e5fef7b09dae0fa37911835e6cf712b05d777260f876ca90730b08601a4069",
-        "size": 81843
+        "sha256": "640ac2bb862df85a5e4e3f2a595f3eb7c26a7feef2c403861307a8624adfd0e4",
+        "size": 81826
       }
     },
     {
@@ -2173,31 +2186,44 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "2d699dd1adc4cab2a7ee4e3400a907017b5900fde5e60178021b37f98a3abfb8",
-      "size": 16164499,
+      "patchedSha256": "fdeb03600b54a056604f1b69842bedf949aef192cfa34bc793d801274de92a00",
+      "size": 16167706,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-      "release": "656.1_kr1",
+      "release": "656.1_kr2",
       "enc": {
         "keyId": 1,
-        "sha256": "34fe3722e752bbc2cb9bce9300e48d1a221026b68a133832d3fbd64d10853e5e",
-        "size": 16164773
+        "sha256": "03b0d57a4b45baa3d2d09ea6508cb24185b16aaa39407c347914c80734255f68",
+        "size": 16167980
       },
       "packs": [
         {
           "kind": "full",
           "base": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-          "entries": 47,
+          "entries": 48,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "656.1_kr1",
-          "size": 803944,
+          "release": "656.1_kr2",
+          "size": 808433,
           "enc": {
             "keyId": 1,
-            "sha256": "7152e6f8995e684d65bf394f865cd508acf9e5b400cbe542f3212b440aca66aa",
-            "size": 803978
+            "sha256": "6382c94fd08708db25ddc30ac1e67756bab5c1d4a3226e1f20c567c03a4bf23d",
+            "size": 808467
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "2d699dd1adc4cab2a7ee4e3400a907017b5900fde5e60178021b37f98a3abfb8",
+          "entries": 3,
+          "asset": "script.script.from-656.1_kr1.pack.zip.wsre",
+          "release": "656.1_kr2",
+          "size": 154864,
+          "enc": {
+            "keyId": 1,
+            "sha256": "9598f218ae6a6b031d5253e9940719d9d09c1b6b5476f6b926b863e891d1616f",
+            "size": 154898
           }
         }
       ]
@@ -2963,9 +2989,44 @@
       "sha256": "68847a86f267463c988083c500e4808e314f8b053f9ea27389924ec2587b1a22",
       "size": 15908956,
       "path": "script.script"
+    },
+    {
+      "sha256": "592ef0ad2223fa3433c8b4ed29ae81b4260e6e98a2e8d9335923d6bec7f99548",
+      "size": 88150932,
+      "path": "config.conf"
+    },
+    {
+      "sha256": "34baad9132aee676ab68e2e693515ce58b61f66ecd83420ddbef79b008894969",
+      "size": 76979,
+      "path": "data/prefab/game/ninth_cia.unity3d"
+    },
+    {
+      "sha256": "d9c1f599a2421b5f397310d22945c9ac99828834a527d6cf92c28a5da2e1e3c9",
+      "size": 65017,
+      "path": "data/prefab/game/ocean_cia.unity3d"
+    },
+    {
+      "sha256": "5da56d8debf34ca23464c79a101ddc5b30daa39582db485edf2cb06b1613b597",
+      "size": 81809,
+      "path": "data/prefab/game/score_cia.unity3d"
+    },
+    {
+      "sha256": "2d699dd1adc4cab2a7ee4e3400a907017b5900fde5e60178021b37f98a3abfb8",
+      "size": 16164499,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "656.1_kr2",
+      "date": "2026-12-31",
+      "items": [
+        {
+          "src": "t",
+          "text": "포인트 임무 10개를 한국어로 바꾸고 전황 센터에서 넘치던 글을 줄임"
+        }
+      ]
+    },
     {
       "version": "656.1_kr1",
       "date": "2026-12-31",
@@ -3053,16 +3114,6 @@
         {
           "src": "t",
           "text": "시험판(검수 전): 맞춤법·함급 표기 정리"
-        }
-      ]
-    },
-    {
-      "version": "0.2.28.test",
-      "date": "2026-12-20",
-      "items": [
-        {
-          "src": "t",
-          "text": "시험판(검수 전): 도감·대사 표기 정리, 일부 그림 영문화"
         }
       ]
     }
