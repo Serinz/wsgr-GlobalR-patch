@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "656.1_kr3",
-  "built": "2027-01-01T11:36:25+09:00",
-  "release": "656.1_kr3",
+  "version": "656.1_kr4",
+  "built": "2027-01-01T15:14:45+09:00",
+  "release": "656.1_kr4",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "7b7bb57dcd44b180d6770b7c4489a4bdbbc5171acb61d5f2618f24c9c4271f55",
-      "size": 88148557,
+      "patchedSha256": "969a67453a2473cb081647402302f923e82636de4c0ab4fdb696fd5f26ece54a",
+      "size": 88148613,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
-      "release": "656.1_kr3",
+      "release": "656.1_kr4",
       "enc": {
         "keyId": 1,
-        "sha256": "b6d06924727d0c3c443a710aae1026a2bb2bf7b0041eed4c076b87554bf17028",
-        "size": 88149935
+        "sha256": "600136ecf58918d18024976114f71834354c575c099a00035b3bbe090d9c9d34",
+        "size": 88149991
       },
       "packs": [
         {
@@ -35,25 +35,25 @@
           "base": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
           "entries": 122,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "656.1_kr3",
-          "size": 7843957,
+          "release": "656.1_kr4",
+          "size": 7843966,
           "enc": {
             "keyId": 1,
-            "sha256": "2d7ea13972c3262d0702567c6bcd3c790a8bd49f2398571b6ce6e284a6d0c339",
-            "size": 7844103
+            "sha256": "19a9d0d1e4836d5a9a4ac60b7a17b707f074169c6aa4310e516d5931faeccf3e",
+            "size": 7844112
           }
         },
         {
           "kind": "hotfix",
-          "base": "2eba586da937f059de16d3fa2caa77021054b6b4c7f68fc9cd8690f1968ebef9",
-          "entries": 2,
-          "asset": "config.conf.from-656.1_kr2.pack.zip.wsre",
-          "release": "656.1_kr3",
-          "size": 1816672,
+          "base": "7b7bb57dcd44b180d6770b7c4489a4bdbbc5171acb61d5f2618f24c9c4271f55",
+          "entries": 1,
+          "asset": "config.conf.from-656.1_kr3.pack.zip.wsre",
+          "release": "656.1_kr4",
+          "size": 4181,
           "enc": {
             "keyId": 1,
-            "sha256": "92c53d6da22857d8e62e614354c3e1d8833d9d655ec99cb8ffc617c294af1e3b",
-            "size": 1816722
+            "sha256": "fc95fd98fc1285dc8240f413e055535f418d147f49626194643a1e9927228d42",
+            "size": 4215
           }
         }
       ]
@@ -3019,9 +3019,24 @@
       "sha256": "2eba586da937f059de16d3fa2caa77021054b6b4c7f68fc9cd8690f1968ebef9",
       "size": 88150483,
       "path": "config.conf"
+    },
+    {
+      "sha256": "7b7bb57dcd44b180d6770b7c4489a4bdbbc5171acb61d5f2618f24c9c4271f55",
+      "size": 88148557,
+      "path": "config.conf"
     }
   ],
   "changes": [
+    {
+      "version": "656.1_kr4",
+      "date": "2027-01-01",
+      "items": [
+        {
+          "src": "t",
+          "text": "전황 상점 천둥 카드 설명 문구 수정"
+        }
+      ]
+    },
     {
       "version": "656.1_kr3",
       "date": "2027-01-01",
@@ -3109,16 +3124,6 @@
         {
           "src": "g",
           "text": "그림 속 글자를 또렷하게 고치고, 공정국 말투와 일부 문구를 다듬음"
-        }
-      ]
-    },
-    {
-      "version": "0.2.30",
-      "date": "2026-12-24",
-      "items": [
-        {
-          "src": "t",
-          "text": "게임 0.0.652.1 대응, 성탄절 새 글 번역"
         }
       ]
     }
