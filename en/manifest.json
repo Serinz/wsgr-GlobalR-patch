@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "en",
-  "version": "656.1_en1",
-  "built": "2026-12-31T18:28:21+09:00",
-  "release": "656.1_en1",
+  "version": "656.1_en2",
+  "built": "2027-01-01T11:37:33+09:00",
+  "release": "656.1_en2",
   "target": {
     "versions": [
       {
@@ -16,18 +16,18 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "96012e90ffed2ad72c991974d5fde0058ffc87ed3afccab870a5a1b18c277cb5",
-      "size": 87840963,
+      "patchedSha256": "20ee1f35a43296b223447bc94174ff46a5e6ef96f9e883796601749774418628",
+      "size": 87840971,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
-      "release": "656.1_en1",
+      "release": "656.1_en2",
       "enc": {
         "keyId": 1,
-        "sha256": "1dae7c8e22c1d9c0af99589a059b6e2aa8e5b7e6705de6ae8f8444d4e936a138",
-        "size": 87842325
+        "sha256": "d6f933f5b2867c3b13a78451660bf5465e6dceba9ab1757d3490e4f8c3eab3e2",
+        "size": 87842333
       },
       "packs": [
         {
@@ -35,12 +35,25 @@
           "base": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
           "entries": 121,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "656.1_en1",
-          "size": 7441286,
+          "release": "656.1_en2",
+          "size": 7441284,
           "enc": {
             "keyId": 1,
-            "sha256": "0a2b76350d72f02efd765494562bc1cd825a43cdb167294dc35f2e186a6caa33",
-            "size": 7441432
+            "sha256": "d79f85633cf976957e13dcd4b97dd76599db8b5b156bc7adebc57483a297f4dc",
+            "size": 7441430
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "96012e90ffed2ad72c991974d5fde0058ffc87ed3afccab870a5a1b18c277cb5",
+          "entries": 1,
+          "asset": "config.conf.from-656.1_en1.pack.zip.wsre",
+          "release": "656.1_en2",
+          "size": 1677166,
+          "enc": {
+            "keyId": 1,
+            "sha256": "ce448d300629a986a15e0cf145d10be3f19b295b56317451013ad40991615c7f",
+            "size": 1677216
           }
         }
       ]
@@ -5351,9 +5364,24 @@
       "sha256": "7c855e7e976cdda10f42dcb079336133c6489e6a1c7aa93538dffb698e3d0b57",
       "size": 15889780,
       "path": "script.script"
+    },
+    {
+      "sha256": "96012e90ffed2ad72c991974d5fde0058ffc87ed3afccab870a5a1b18c277cb5",
+      "size": 87840963,
+      "path": "config.conf"
     }
   ],
   "changes": [
+    {
+      "version": "656.1_en2",
+      "date": "2027-01-01",
+      "items": [
+        {
+          "src": "t",
+          "text": "Corrected 3 ship lines to match the censored version of the game"
+        }
+      ]
+    },
     {
       "version": "656.1_en1",
       "date": "2026-12-31",
