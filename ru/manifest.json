@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ru",
-  "version": "656.1_ru1",
-  "built": "2027-01-01T11:26:33+09:00",
-  "release": "656.1_ru1",
+  "version": "656.1_ru2",
+  "built": "2027-01-02T00:06:19+09:00",
+  "release": "656.1_ru2",
   "target": {
     "versions": [
       {
@@ -16,17 +16,17 @@
     {
       "path": "config.conf",
       "type": "text",
-      "patchedSha256": "e984da1210d0f075bb155b4fe1aee93ce3f337f38ea6f52ee48b47a9eb9fab66",
+      "patchedSha256": "cca31f940c6ce3bdd5bab2dd37ff73e20d108cc0c2a93041e77ef56b4a511bab",
       "size": 97385329,
       "asset": "config.conf.wsre",
       "required": true,
       "group": "text_data",
       "baseSource": "files",
       "baseSha256": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
-      "release": "656.1_ru1",
+      "release": "656.1_ru2",
       "enc": {
         "keyId": 1,
-        "sha256": "8d331f725d22308cc57d3240973c169a4ed76ddd0951b8e644ca7aac17cbe456",
+        "sha256": "ac2994a4a5def436e005e71a19e6c341ea34405d8713af9b8ddd0b7c67338534",
         "size": 97386835
       },
       "packs": [
@@ -35,12 +35,25 @@
           "base": "bcd17d5f74f1a10f761fe7b36d76ba2717690408c9d844012a6922991cbb05b5",
           "entries": 121,
           "asset": "config.conf.full.pack.zip.wsre",
-          "release": "656.1_ru1",
-          "size": 8573367,
+          "release": "656.1_ru2",
+          "size": 8573335,
           "enc": {
             "keyId": 1,
-            "sha256": "08c537225a2502053f823c23c63562c98cb14c56abace0616e69fadc45f4fb95",
-            "size": 8573529
+            "sha256": "a9490886a75e49f5139add1c5a7af4137a7caeacb8a48f2a61c3ac08a1e39fce",
+            "size": 8573497
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "e984da1210d0f075bb155b4fe1aee93ce3f337f38ea6f52ee48b47a9eb9fab66",
+          "entries": 3,
+          "asset": "config.conf.from-656.1_ru1.pack.zip.wsre",
+          "release": "656.1_ru2",
+          "size": 4873527,
+          "enc": {
+            "keyId": 1,
+            "sha256": "84685d88e80dd6662e0741731bcd31e5eebd4bcb501b46795356a2870fb48219",
+            "size": 4873625
           }
         }
       ]
@@ -1357,18 +1370,18 @@
     {
       "path": "data/prefab/game/home.unity3d",
       "type": "bundle",
-      "patchedSha256": "bd9b808912ba94840eac44fa07a211f89ef6e6ff4ad34cfb829d1a0522ca0f50",
-      "size": 84939,
+      "patchedSha256": "8f769c862aa4d1f5187ea00c516582385028984f0fae7f4059976c9349677596",
+      "size": 84951,
       "asset": "data__prefab__game__home.unity3d.wsre",
       "required": false,
       "group": "common",
       "baseSource": "files",
       "baseSha256": "5b76b2e0d619985456166b150891fe56b6c09e5bfabc4bcaeb5553df9c16ca10",
-      "release": "656.1_ru1",
+      "release": "656.1_ru2",
       "enc": {
         "keyId": 1,
-        "sha256": "6211c62ec34d36810341b1e03c87c11bc124d11b52c8d5bd85c2fc5f667fab5f",
-        "size": 84973
+        "sha256": "b6b08bf3cb7d9234aff3d30a4499ba4c6de2564342f70678fa022db4c6f2f44b",
+        "size": 84985
       }
     },
     {
@@ -5023,9 +5036,29 @@
       "sha256": "97a220d1402232b113ff435d9cb84362527d19201bec69fd4946aaf33eb9b09d",
       "size": 16086204,
       "path": "script.script"
+    },
+    {
+      "sha256": "e984da1210d0f075bb155b4fe1aee93ce3f337f38ea6f52ee48b47a9eb9fab66",
+      "size": 97385329,
+      "path": "config.conf"
+    },
+    {
+      "sha256": "bd9b808912ba94840eac44fa07a211f89ef6e6ff4ad34cfb829d1a0522ca0f50",
+      "size": 84939,
+      "path": "data/prefab/game/home.unity3d"
     }
   ],
   "changes": [
+    {
+      "version": "656.1_ru2",
+      "date": "2027-01-02",
+      "items": [
+        {
+          "src": "t",
+          "text": "Исправлены искажённые буквы в репликах и подпись кнопки «Задания»"
+        }
+      ]
+    },
     {
       "version": "656.1_ru1",
       "date": "2027-01-01",
