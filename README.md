@@ -1,6 +1,6 @@
 # WSGirlobalR
 
-전함소녀 R 중국 서버를 다국어(현재 한국어/영어)로 플레이할 수 있는 비공식 팬 번역 패치입니다.
+전함소녀 R 중국 서버를 다국어(현재 한국어/영어/러시아어)로 플레이할 수 있는 비공식 팬 번역 패치입니다.
 
 **[앱 받기](https://github.com/Serinz/wsgr-GlobalR-patch/releases/latest)**  
 **[설치 튜토리얼](https://serinz.github.io/wsgr-GlobalR-guide/tutorial.html)**  
@@ -8,7 +8,7 @@
 [English](#english)
 
 ## 번역한 것
-- 현재 한국어, 영어(검수 전) 지원. (러시아어, 스페인어 작업 중)
+- 현재 한국어, 영어(검수 전), 러시아어(검수 전) 지원. (스페인어 작업 중)
 - 함선 대사와 도감 설명
 - 스킬, 장비, 임무, 아이템 설명
 - 메뉴와 안내문
@@ -35,10 +35,10 @@
 2. Shizuku를 설치하고 시작합니다. 켜는 방법은 [설치 튜토리얼](https://serinz.github.io/wsgr-GlobalR-guide/tutorial.html)에 휴대전화 편과 앱플레이어 편(LD플레이어 14 기준)이 있습니다. 앱의 도움말 탭 → **튜토리얼 보기**에서도 볼 수 있습니다. 휴대전화에서는 무선 디버깅을 씁니다.
    ※ 보안을 위해 카페 같은 공용 Wi-Fi에서는 켜지 말 것을 권합니다.
 3. 앱의 설정 탭에서 **Shizuku 권한 요청**을 누르고 허용합니다.
-4. 패치 탭에서 '한국어'를 고르고 **적용**을 누릅니다. 원본은 자동으로 백업됩니다. (영어로 하시려면 English를 고르시면 됩니다.)
+4. 패치 탭에서 '한국어'를 고르고 **적용**을 누릅니다. 원본은 자동으로 백업됩니다. (영어로 하시려면 English, 러시아어로 하시려면 Русский를 고르시면 됩니다.)
 5. 끝나면 홈 탭의 **게임 시작**으로 게임을 켭니다.
 
-패치 파일(한국어 약 90MB, 영어 약 105MB)은 앱이 알아서 받습니다. 받을 때는 Wi-Fi를 권합니다.
+패치 파일(한국어 약 90MB, 영어 약 105MB, 러시아어 약 110MB)은 앱이 알아서 받습니다. 받을 때는 Wi-Fi를 권합니다.
 일단 패치를 적용한 뒤에는 Shizuku가 꺼져도 게임은 설정한 언어로 나옵니다.
 
 ## 꼭 지켜 주세요
@@ -74,7 +74,7 @@
 | 경로 | 내용 |
 |---|---|
 | `index.json` | 언어 목록, 버전, 앱 최소 버전, 공지 (앱이 가장 먼저 읽음) |
-| `ko/manifest.json`, `en/manifest.json` | 언어별 패치 파일 목록 |
+| `ko/manifest.json`, `en/manifest.json`, `ru/manifest.json` | 언어별 패치 파일 목록 |
 | `ko/names.json` | 웹 도감이 읽는 한국어 이름표 |
 | Releases `app-<판>` | 패치앱 APK |
 | [wsgr-GlobalR-data](https://github.com/Serinz/wsgr-GlobalR-data) | 언어별 패치 파일 (앱 전용 암호화, 앱이 알아서 받음) |
@@ -86,18 +86,18 @@
 
 ## English
 
-An unofficial fan translation patch that lets you play the mainland China server of Warship Girls R in other languages (currently Korean and English).
+An unofficial fan translation patch that lets you play the mainland China server of Warship Girls R in other languages (currently Korean, English and Russian).
 
 **[Get the app](https://github.com/Serinz/wsgr-GlobalR-patch/releases/latest)**  
 **[Installation tutorial](https://serinz.github.io/wsgr-GlobalR-guide/en/tutorial.html)**  
 **[WSGirlobalR guide](https://serinz.github.io/wsgr-GlobalR-guide/en/)**
 
-> **The English translation has not been reviewed yet, so expect mistakes and awkward lines.**
+> **The English and Russian translations have not been reviewed yet, so expect mistakes and awkward lines.**
 
 **We are looking for translation materials:** Thai text from the former Thai server and English text from the former global server. If you have any, please let us know.
 
 ### What is translated
-- Available now: Korean and English (not yet reviewed). Russian and Spanish are in progress.
+- Available now: Korean, English (not yet reviewed) and Russian (not yet reviewed). Spanish is in progress.
 - Ship lines and archive entries
 - Skill, equipment, mission and item descriptions
 - Menus and notices
@@ -125,10 +125,10 @@ Phones do not need root. On an emulator, turn on root access in its settings.
    \* For your security, avoid turning it on over public Wi-Fi such as in a café.
 3. In the app's Settings tab, tap **Request permission** and allow it.  
    \* If the app still says Shizuku is not running after you start it, go to the home screen and come back to the app.
-4. In the Patch tab, choose English and tap **Apply**. The original files are backed up automatically. (For Korean, choose 한국어.)
+4. In the Patch tab, choose English and tap **Apply**. The original files are backed up automatically. (For Korean, choose 한국어. For Russian, choose Русский.)
 5. When it is done, start the game with **Start game** on the Home tab.
 
-The app downloads the patch files for you (about 105 MB for English, 90 MB for Korean). Wi-Fi is recommended.  
+The app downloads the patch files for you (about 105 MB for English, 90 MB for Korean, 110 MB for Russian). Wi-Fi is recommended.  
 Once the patch is applied, the game stays in the language you chose even when Shizuku is off.
 
 ### Important
@@ -164,7 +164,7 @@ Tell us from Settings → Report a problem → **Send log**. It sends your devic
 | Path | Contents |
 |---|---|
 | `index.json` | Languages, versions, minimum app version and notice (the app reads this first) |
-| `ko/manifest.json`, `en/manifest.json` | Patch file list for each language |
+| `ko/manifest.json`, `en/manifest.json`, `ru/manifest.json` | Patch file list for each language |
 | `ko/names.json` | Korean name table used by the web guide |
 | Releases `app-<version>` | Patch app APK |
 | [wsgr-GlobalR-data](https://github.com/Serinz/wsgr-GlobalR-data) | Patch files for each language (encrypted for the app, which downloads them for you) |
