@@ -27,7 +27,7 @@
       "label": "Русский",
       "kind": "patch",
       "manifest": "ru/manifest.json",
-      "version": "656.1_ru2"
+      "version": "656.1_ru3"
     }
   ],
   "assetRepo": "Serinz/wsgr-GlobalR-data",
