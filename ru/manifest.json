@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ru",
-  "version": "656.1_ru2",
-  "built": "2027-01-02T00:06:19+09:00",
-  "release": "656.1_ru2",
+  "version": "656.1_ru3",
+  "built": "2027-01-02T12:52:49+09:00",
+  "release": "656.1_ru3",
   "target": {
     "versions": [
       {
@@ -4481,31 +4481,44 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "d51871e713392d89c646d5dc918c936b84840e6b2a7e2636ed42457f3816e816",
-      "size": 16252387,
+      "patchedSha256": "21cb1fca603ec3e977739a6632ddb6716f0ac6446fff06b7b1a3796ece9a1d94",
+      "size": 18121684,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-      "release": "656.1_ru1",
+      "release": "656.1_ru3",
       "enc": {
         "keyId": 1,
-        "sha256": "272e913eef052fc97f82c73a8653bfa8fcad530083d05b5a671fe481b9e237a9",
-        "size": 16252661
+        "sha256": "ee1a9019c4dceaf629d014d901646e8ba0ade9d05c223c523f0cc974c3cdc1dc",
+        "size": 18121990
       },
       "packs": [
         {
           "kind": "full",
           "base": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-          "entries": 47,
+          "entries": 49,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "656.1_ru1",
-          "size": 815031,
+          "release": "656.1_ru3",
+          "size": 1260079,
           "enc": {
             "keyId": 1,
-            "sha256": "6c19329a9b4f95fd2c14f7f42752a7994e815f75734b02973f604461c4f8880c",
-            "size": 815065
+            "sha256": "46b72dc46180e8045018faf92f01753dc9c9aa063298d7ccbcd08ab67fd1fc0d",
+            "size": 1260129
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "d51871e713392d89c646d5dc918c936b84840e6b2a7e2636ed42457f3816e816",
+          "entries": 3,
+          "asset": "script.script.from-656.1_ru2.pack.zip.wsre",
+          "release": "656.1_ru3",
+          "size": 456760,
+          "enc": {
+            "keyId": 1,
+            "sha256": "040c73ddf1936e8c7405711b1ad86b81202a08dd9d214254eac34aed5f50c4c0",
+            "size": 456794
           }
         }
       ]
@@ -5046,9 +5059,24 @@
       "sha256": "bd9b808912ba94840eac44fa07a211f89ef6e6ff4ad34cfb829d1a0522ca0f50",
       "size": 84939,
       "path": "data/prefab/game/home.unity3d"
+    },
+    {
+      "sha256": "d51871e713392d89c646d5dc918c936b84840e6b2a7e2636ed42457f3816e816",
+      "size": 16252387,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "656.1_ru3",
+      "date": "2027-01-02",
+      "items": [
+        {
+          "src": "t",
+          "text": "Переведены тексты специальной постройки и названия трёх вражеских флотов события"
+        }
+      ]
+    },
     {
       "version": "656.1_ru2",
       "date": "2027-01-02",
