@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "en",
-  "version": "656.1_en2",
-  "built": "2027-01-01T11:37:33+09:00",
-  "release": "656.1_en2",
+  "version": "656.1_en3",
+  "built": "2027-01-02T12:52:23+09:00",
+  "release": "656.1_en3",
   "target": {
     "versions": [
       {
@@ -4379,31 +4379,44 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "2bce2badca4f64805a2f7375744bd2e23fe53dafbd1053dbd5afe36f605cc96e",
-      "size": 16149219,
+      "patchedSha256": "2b55920c9d4acd3e58e3cf11b28b312f3decdc0a0675b7af6059505fffa973ff",
+      "size": 17614856,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-      "release": "656.1_en1",
+      "release": "656.1_en3",
       "enc": {
         "keyId": 1,
-        "sha256": "f2f24f2715db31262698da6399bd4876a657c8dcd9bcd2e9c74bb937e810be93",
-        "size": 16149493
+        "sha256": "28dee0733021244977a9f33eeecde848c0c1aa61ccb082a52c2562c05c450428",
+        "size": 17615146
       },
       "packs": [
         {
           "kind": "full",
           "base": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-          "entries": 48,
+          "entries": 50,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "656.1_en1",
-          "size": 810945,
+          "release": "656.1_en3",
+          "size": 1201575,
           "enc": {
             "keyId": 1,
-            "sha256": "68b21b071c1c42e23bebd4ae011854778fc6acef1c130d893bd908802c97b8d5",
-            "size": 810979
+            "sha256": "2734cf7f4698572bbdb8ad451e1ec7ecb955ff15424288127891f4696683800e",
+            "size": 1201625
+          }
+        },
+        {
+          "kind": "hotfix",
+          "base": "2bce2badca4f64805a2f7375744bd2e23fe53dafbd1053dbd5afe36f605cc96e",
+          "entries": 3,
+          "asset": "script.script.from-656.1_en2.pack.zip.wsre",
+          "release": "656.1_en3",
+          "size": 400908,
+          "enc": {
+            "keyId": 1,
+            "sha256": "f56a6437d932fd6ceaf0a029a1375a8f12591201120364f6706015423cab645b",
+            "size": 400942
           }
         }
       ]
@@ -5369,9 +5382,24 @@
       "sha256": "96012e90ffed2ad72c991974d5fde0058ffc87ed3afccab870a5a1b18c277cb5",
       "size": 87840963,
       "path": "config.conf"
+    },
+    {
+      "sha256": "2bce2badca4f64805a2f7375744bd2e23fe53dafbd1053dbd5afe36f605cc96e",
+      "size": 16149219,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "656.1_en3",
+      "date": "2027-01-02",
+      "items": [
+        {
+          "src": "t",
+          "text": "Fixed untranslated text in Special Construction and three event enemy fleet names"
+        }
+      ]
+    },
     {
       "version": "656.1_en2",
       "date": "2027-01-01",
