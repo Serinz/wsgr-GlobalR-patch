@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "language": "ko",
-  "version": "656.1_kr4",
-  "built": "2027-01-01T15:14:45+09:00",
-  "release": "656.1_kr4",
+  "version": "656.1_kr5",
+  "built": "2027-01-02T12:52:01+09:00",
+  "release": "656.1_kr5",
   "target": {
     "versions": [
       {
@@ -2186,44 +2186,44 @@
     {
       "path": "script.script",
       "type": "text",
-      "patchedSha256": "fdeb03600b54a056604f1b69842bedf949aef192cfa34bc793d801274de92a00",
-      "size": 16167706,
+      "patchedSha256": "861a735a3925e854a4234fb2e560a42cc2a830c48273dada4cfe8b92968ed5b3",
+      "size": 17636093,
       "asset": "script.script.wsre",
       "required": true,
       "group": "text_ui",
       "baseSource": "files",
       "baseSha256": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-      "release": "656.1_kr2",
+      "release": "656.1_kr5",
       "enc": {
         "keyId": 1,
-        "sha256": "03b0d57a4b45baa3d2d09ea6508cb24185b16aaa39407c347914c80734255f68",
-        "size": 16167980
+        "sha256": "8fc84815eabb06d694dea2d26649b14e3aa937457df04cd81f426524a5605fc5",
+        "size": 17636383
       },
       "packs": [
         {
           "kind": "full",
           "base": "9429badcc570a5bda42c968f044a17ff814f2f072e0b889b26f09de3aa85c690",
-          "entries": 48,
+          "entries": 50,
           "asset": "script.script.full.pack.zip.wsre",
-          "release": "656.1_kr2",
-          "size": 808433,
+          "release": "656.1_kr5",
+          "size": 1186783,
           "enc": {
             "keyId": 1,
-            "sha256": "6382c94fd08708db25ddc30ac1e67756bab5c1d4a3226e1f20c567c03a4bf23d",
-            "size": 808467
+            "sha256": "53cd0a5b910abb67e120e9c15dbcc7122b75f75d611d4a5d6ee07791fc7e2170",
+            "size": 1186833
           }
         },
         {
           "kind": "hotfix",
-          "base": "2d699dd1adc4cab2a7ee4e3400a907017b5900fde5e60178021b37f98a3abfb8",
+          "base": "fdeb03600b54a056604f1b69842bedf949aef192cfa34bc793d801274de92a00",
           "entries": 3,
-          "asset": "script.script.from-656.1_kr1.pack.zip.wsre",
-          "release": "656.1_kr2",
-          "size": 154864,
+          "asset": "script.script.from-656.1_kr4.pack.zip.wsre",
+          "release": "656.1_kr5",
+          "size": 388474,
           "enc": {
             "keyId": 1,
-            "sha256": "9598f218ae6a6b031d5253e9940719d9d09c1b6b5476f6b926b863e891d1616f",
-            "size": 154898
+            "sha256": "fb4666ff9bae102958999808d31f4d071c111ea92393c88be47dff3be6fb14ff",
+            "size": 388508
           }
         }
       ]
@@ -3024,9 +3024,24 @@
       "sha256": "7b7bb57dcd44b180d6770b7c4489a4bdbbc5171acb61d5f2618f24c9c4271f55",
       "size": 88148557,
       "path": "config.conf"
+    },
+    {
+      "sha256": "fdeb03600b54a056604f1b69842bedf949aef192cfa34bc793d801274de92a00",
+      "size": 16167706,
+      "path": "script.script"
     }
   ],
   "changes": [
+    {
+      "version": "656.1_kr5",
+      "date": "2027-01-02",
+      "items": [
+        {
+          "src": "t",
+          "text": "특수 건조의 미번역 글과 이벤트 적 함대 이름 3개 수정"
+        }
+      ]
+    },
     {
       "version": "656.1_kr4",
       "date": "2027-01-01",
@@ -3114,16 +3129,6 @@
         {
           "src": "t",
           "text": "함선 소개·스킬·이야기 번역을 다시 다듬고, 스킬 컷인 글자를 크고 또렷하게 고침"
-        }
-      ]
-    },
-    {
-      "version": "0.2.31",
-      "date": "2026-12-24",
-      "items": [
-        {
-          "src": "g",
-          "text": "그림 속 글자를 또렷하게 고치고, 공정국 말투와 일부 문구를 다듬음"
         }
       ]
     }
